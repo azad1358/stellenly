@@ -204,6 +204,11 @@
    "board": "applike-group",
    "company": "Applike Group"
   },
+  "aquablubv": {
+   "ats": "recruitee",
+   "board": "aquablu",
+   "company": "Aquablu B.V"
+  },
   "archimed": {
    "ats": "workable",
    "board": "archimed",
@@ -2946,6 +2951,7 @@
   "meridionag": "2026-11-16",
   "milengogmbh": "2026-11-09",
   "milesmobility": "2026-11-26",
+  "minio": "2026-11-28",
   "mirakl": "2026-11-26",
   "mobileye": "2026-11-26",
   "mollie": "2026-11-14",
@@ -3185,6 +3191,7 @@
   "xaltbusinessconsultinggmbh": "2026-11-09",
   "xtpgmbh": "2026-11-26",
   "yamistudiosug": "2026-11-18",
+  "yldcom": "2026-11-28",
   "youcould": "2026-11-18",
   "yzrcapital": "2026-11-17",
   "zattoo": "2026-11-26",
