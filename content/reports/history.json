@@ -36,12 +36,12 @@
   "visa": 321
  },
  "2026-W48": {
-  "active": 6392,
-  "median_salary": 90000,
-  "new_7d": 1299,
+  "active": 6359,
+  "median_salary": 91250,
+  "new_7d": 1288,
   "no_german_pct": 15,
   "remote_pct": 25,
   "salary_pct": 8,
-  "visa": 401
+  "visa": 395
  }
 }
