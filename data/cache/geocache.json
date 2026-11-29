@@ -385,6 +385,12 @@
 "lat": 31.9669,
 "lon": -81.0626
 },
+"*|chavannes-de-bogis": {
+"cc": "ch",
+"lat": 46.3446,
+"lon": 6.1626,
+"state": "CH-VD"
+},
 "*|chelmsford": {
 "cc": "gb",
 "lat": 51.7345,
@@ -412,6 +418,12 @@
 "lon": 2.3055
 },
 "*|covent garden - hybrid": null,
+"*|coventry": {
+"cc": "gb",
+"lat": 52.4082,
+"lon": -1.5105,
+"state": "GB-ENG"
+},
 "*|dale, indiana": {
 "cc": "us",
 "lat": 38.1689,
@@ -482,6 +494,12 @@
 "lat": 51.1286,
 "lon": -0.0143,
 "state": "GB-ENG"
+},
+"*|ecublens": {
+"cc": "ch",
+"lat": 46.5258,
+"lon": 6.5621,
+"state": "CH-VD"
 },
 "*|edinburgh": {
 "cc": "gb",
@@ -1155,6 +1173,12 @@
 "lon": -71.3138,
 "state": "US-RI"
 },
+"*|newquay": {
+"cc": "gb",
+"lat": 50.4134,
+"lon": -5.0849,
+"state": "GB-ENG"
+},
 "*|nice": {
 "cc": "fr",
 "lat": 43.7009,
@@ -1187,6 +1211,12 @@
 "cc": "gb",
 "lat": 52.6286,
 "lon": 1.2924
+},
+"*|nottingham": {
+"cc": "gb",
+"lat": 52.9534,
+"lon": -1.1496,
+"state": "GB-ENG"
 },
 "*|nous hq": {
 "cc": "co",
@@ -3140,6 +3170,12 @@
 "cc": "de",
 "lat": 48.1921,
 "lon": 11.6402,
+"state": "DE-BY"
+},
+"de|unterschleißheim": {
+"cc": "de",
+"lat": 48.277,
+"lon": 11.5535,
 "state": "DE-BY"
 },
 "de|verden": {
