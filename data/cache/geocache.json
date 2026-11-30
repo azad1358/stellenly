@@ -138,6 +138,12 @@
 "lon": 16.2344,
 "state": "AT-3"
 },
+"*|bagnolet": {
+"cc": "fr",
+"lat": 48.8688,
+"lon": 2.4174,
+"state": "FR-IDF"
+},
 "*|basel, basel-stadt, switzerland": {
 "cc": "ch",
 "lat": 47.5581,
