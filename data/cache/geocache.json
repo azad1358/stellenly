@@ -12,6 +12,12 @@
 "state": "GB-ENG"
 },
 "*|addlestone, richmond upon thames, united kingdom": null,
+"*|aesch": {
+"cc": "ch",
+"lat": 47.4682,
+"lon": 7.598,
+"state": "CH-BL"
+},
 "*|alkmaar": {
 "cc": "nl",
 "lat": 52.6009,
@@ -155,6 +161,12 @@
 "state": "GB-ENG"
 },
 "*|bay area, san fransisco": null,
+"*|bedford": {
+"cc": "us",
+"lat": 40.0271,
+"lon": -78.5237,
+"state": "US-PA"
+},
 "*|belfast": {
 "cc": "gb",
 "lat": 54.5964,
@@ -219,6 +231,12 @@
 "cc": "gb",
 "lat": 52.4949,
 "lon": -1.8518
+},
+"*|birr": {
+"cc": "fr",
+"lat": 47.614,
+"lon": 6.7856,
+"state": "FR-BFC"
 },
 "*|blackburn, lancashire": {
 "cc": "gb",
@@ -411,6 +429,12 @@
 "cc": "ch",
 "lat": 45.8355,
 "lon": 9.029
+},
+"*|christchurch": {
+"cc": "nz",
+"lat": -43.531,
+"lon": 172.6364,
+"state": "NZ-CAN"
 },
 "*|clichy": {
 "cc": "fr",
@@ -833,6 +857,12 @@
 "lon": 9.1069,
 "state": "DE-BW"
 },
+"*|kriens": {
+"cc": "ch",
+"lat": 47.0341,
+"lon": 8.2808,
+"state": "CH-LU"
+},
 "*|königs wusterhausen": {
 "cc": "de",
 "lat": 52.2995,
@@ -849,6 +879,12 @@
 "lat": 49.1983,
 "lon": 8.1123,
 "state": "DE-RP"
+},
+"*|launceston": {
+"cc": "au",
+"lat": -41.4341,
+"lon": 147.1373,
+"state": "AU-TAS"
 },
 "*|lausanne": {
 "cc": "ch",
@@ -1104,6 +1140,12 @@
 "lat": 51.7576,
 "lon": 4.1656
 },
+"*|middleton": {
+"cc": "gb",
+"lat": 54.2576,
+"lon": -0.8002,
+"state": "GB-ENG"
+},
 "*|milton keynes": {
 "cc": "gb",
 "lat": 52.0407,
@@ -1227,6 +1269,12 @@
 "cc": "ch",
 "lat": 46.3821,
 "lon": 6.2403
+},
+"*|oberhaching": {
+"cc": "de",
+"lat": 48.0262,
+"lon": 11.5962,
+"state": "DE-BY"
 },
 "*|olten": {
 "cc": "ch",
@@ -1838,6 +1886,12 @@
 "lat": 51.5004,
 "lon": -0.1265,
 "state": "GB-ENG"
+},
+"*|wetzikon": {
+"cc": "ch",
+"lat": 47.3227,
+"lon": 8.7981,
+"state": "CH-ZH"
 },
 "*|willows factory, bridgwater": null,
 "*|winchester": {
@@ -2546,6 +2600,12 @@
 "lon": 11.7825,
 "state": "DE-BY"
 },
+"de|herford": {
+"cc": "de",
+"lat": 52.1152,
+"lon": 8.6711,
+"state": "DE-NW"
+},
 "de|hildesheim": {
 "cc": "de",
 "lat": 52.1527,
@@ -2872,6 +2932,12 @@
 "state": "DE-NW"
 },
 "de|nationwide": null,
+"de|neu-ulm": {
+"cc": "de",
+"lat": 48.3953,
+"lon": 10.0005,
+"state": "DE-BY"
+},
 "de|neubrandenburg": {
 "cc": "de",
 "lat": 53.5574,
@@ -2900,6 +2966,12 @@
 "cc": "de",
 "lat": 49.4539,
 "lon": 11.0773,
+"state": "DE-BY"
+},
+"de|oberhaching": {
+"cc": "de",
+"lat": 48.0262,
+"lon": 11.5962,
 "state": "DE-BY"
 },
 "de|oberkrämer": {
