@@ -43,5 +43,14 @@
   "remote_pct": 25,
   "salary_pct": 8,
   "visa": 394
+ },
+ "2026-W49": {
+  "active": 6451,
+  "median_salary": 91318,
+  "new_7d": 1311,
+  "no_german_pct": 15,
+  "remote_pct": 25,
+  "salary_pct": 8,
+  "visa": 396
  }
 }
