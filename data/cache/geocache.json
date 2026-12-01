@@ -2342,6 +2342,12 @@
 "lon": 10.0667,
 "state": "DE-BY"
 },
+"de|emden": {
+"cc": "de",
+"lat": 53.3671,
+"lon": 7.2058,
+"state": "DE-NI"
+},
 "de|emea": {
 "cc": "de",
 "lat": 53.4911,
@@ -2660,6 +2666,12 @@
 "lat": 49.7369,
 "lon": 8.5713,
 "state": "DE-HE"
+},
+"de|hückelhoven": {
+"cc": "de",
+"lat": 51.0552,
+"lon": 6.2247,
+"state": "DE-NW"
 },
 "de|hürth": {
 "cc": "de",

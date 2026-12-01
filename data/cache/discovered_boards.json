@@ -1088,6 +1088,12 @@
    "region": "https://careers.inco-group.co",
    "company": "INCO GROUP"
   },
+  "indg": {
+   "ats": "recruitee",
+   "board": "indg",
+   "region": "https://jobs.indg.com",
+   "company": "INDG"
+  },
   "indiecamperslinkedin": {
    "ats": "greenhouse",
    "board": "indiecampers-linkedin",
@@ -1459,6 +1465,11 @@
    "ats": "workable",
    "board": "mlabs",
    "company": "Mlabs"
+  },
+  "modash": {
+   "ats": "workable",
+   "board": "modash",
+   "company": "Modash"
   },
   "mondaycom": {
    "ats": "ashby",
@@ -2122,6 +2133,11 @@
    "board": "sonarsource",
    "company": "Sonarsource"
   },
+  "sonicwall": {
+   "ats": "greenhouse",
+   "board": "sonicwall",
+   "company": "Sonicwall"
+  },
   "sonyinteractiveentertainmentglobal": {
    "ats": "greenhouse",
    "board": "sonyinteractiveentertainmentglobal",
@@ -2177,6 +2193,11 @@
    "ats": "ashby",
    "board": "StealthRocketryStartup",
    "company": "Stealthrocketrystartup"
+  },
+  "strava": {
+   "ats": "ashby",
+   "board": "Strava",
+   "company": "Strava"
   },
   "suenaenergy": {
    "ats": "personio",
@@ -2444,6 +2465,11 @@
    "ats": "greenhouse",
    "board": "verifone",
    "company": "Verifone"
+  },
+  "verticalcompute": {
+   "ats": "recruitee",
+   "board": "verticalcompute",
+   "company": "Vertical Compute"
   },
   "vesoma": {
    "ats": "ashby",
@@ -2875,6 +2901,7 @@
   "fluiddesigngmbh": "2026-11-16",
   "focalsystems": "2026-10-28",
   "foodlabs": "2026-10-27",
+  "formbricksgmbh": "2026-12-01",
   "forteilgmbhbonify": "2026-11-30",
   "freenow": "2026-11-26",
   "freshcellssystemsengineeringgmbh": "2026-11-03",
@@ -2887,7 +2914,7 @@
   "genuinebeautygmbh": "2026-11-27",
   "getbeautyai": "2026-11-18",
   "getologmbh": "2026-11-11",
-  "gfic": "2026-10-27",
+  "gfic": "2026-12-01",
   "gitlab": "2026-11-26",
   "glassflow": "2026-11-11",
   "glimmer": "2026-11-30",
@@ -2900,7 +2927,7 @@
   "grip": "2026-10-27",
   "gtmbase": "2026-11-22",
   "guldberggmbh": "2026-11-27",
-  "hacoy": "2026-11-01",
+  "hacoy": "2026-12-01",
   "handly": "2026-11-30",
   "harnessopenpositionsjobopportunities": "2026-11-16",
   "haste": "2026-11-05",
@@ -2917,7 +2944,7 @@
   "hornetsecurity": "2026-11-05",
   "hostaway": "2026-10-27",
   "hozah": "2026-11-03",
-  "htechsupports": "2026-10-29",
+  "htechsupports": "2026-12-01",
   "humifygmbh": "2026-11-02",
   "hurracom": "2026-11-27",
   "hypofriendgmbh": "2026-11-19",
@@ -2927,7 +2954,7 @@
   "ilosprojectsgmbhcokg": "2026-11-25",
   "imagostockpeoplegmbh": "2026-11-05",
   "inca": "2026-11-03",
-  "indiekidzgmbh": "2026-10-27",
+  "indiekidzgmbh": "2026-12-01",
   "industrialapplicationsoftwaregmbh": "2026-11-17",
   "instagrid": "2026-11-26",
   "isaraerospace": "2026-11-26",
@@ -2966,9 +2993,9 @@
   "luscii": "2026-10-29",
   "luxexperience": "2026-11-11",
   "magazinogmbh": "2026-11-26",
-  "maia": "2026-11-01",
+  "maia": "2026-12-01",
   "makersitegmbh": "2026-11-26",
-  "makingscience": "2026-10-27",
+  "makingscience": "2026-12-01",
   "malt": "2026-11-08",
   "mammutpharma": "2026-11-11",
   "manugygmbh": "2026-11-19",
@@ -3193,7 +3220,6 @@
   "vanillasteel": "2026-10-27",
   "vectranetworks": "2026-11-20",
   "veeamsoftware": "2026-11-27",
-  "verticalcompute": "2026-10-27",
   "verwaltungssprunggmbh": "2026-10-28",
   "vestlane": "2026-11-05",
   "vetaiongmbh": "2026-11-03",
@@ -3231,6 +3257,7 @@
   "wundermanthompson": "2026-10-30",
   "wundermobility": "2026-10-30",
   "xaltbusinessconsultinggmbh": "2026-11-09",
+  "xdeckgmbh": "2026-12-01",
   "xtpgmbh": "2026-11-26",
   "yamistudiosug": "2026-11-18",
   "yldcom": "2026-11-28",
