@@ -1,4 +1,10 @@
 {
+"*|'s-hertogenbosch, noord-brabant, nederland": {
+"cc": "nl",
+"lat": 51.6889,
+"lon": 5.3031,
+"state": "NL-NB"
+},
 "*|+/-1 central european time/remote": null,
 "*|9th arrondissement of paris, 75009, paris": {
 "cc": "fr",

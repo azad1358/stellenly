@@ -148,6 +148,11 @@
    "board": "amboss",
    "company": "AMBOSS"
   },
+  "ampecoglobal": {
+   "ats": "lever",
+   "board": "ampeco-global",
+   "company": "Ampeco Global"
+  },
   "amplitude": {
    "ats": "ashby",
    "board": "amplitude",
@@ -2956,6 +2961,7 @@
   "inca": "2026-11-03",
   "indiekidzgmbh": "2026-12-01",
   "industrialapplicationsoftwaregmbh": "2026-11-17",
+  "innogames": "2026-12-01",
   "instagrid": "2026-11-26",
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
