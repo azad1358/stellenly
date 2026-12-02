@@ -239,6 +239,11 @@
    "board": "Ashby",
    "company": "Ashby"
   },
+  "assemblyai": {
+   "ats": "greenhouse",
+   "board": "assemblyai",
+   "company": "AssemblyAI"
+  },
   "asteralabs": {
    "ats": "greenhouse",
    "board": "asteralabs",
@@ -378,6 +383,11 @@
    "ats": "lever",
    "board": "cagents",
    "company": "Cagents"
+  },
+  "cambridgeaerospace": {
+   "ats": "ashby",
+   "board": "cambridge-aerospace",
+   "company": "Cambridge Aerospace"
   },
   "canarytechnologies": {
    "ats": "lever",
@@ -652,6 +662,11 @@
    "board": "distribusion",
    "region": "https://careers.distribusion.com",
    "company": "Distribusion Technologies"
+  },
+  "divio": {
+   "ats": "workable",
+   "board": "divio",
+   "company": "Divio"
   },
   "dkbcodefactory": {
    "ats": "greenhouse",
@@ -1067,6 +1082,11 @@
    "region": "https://jobs.idealo.com",
    "company": "idealo internet GmbH"
   },
+  "ideals": {
+   "ats": "ashby",
+   "board": "ideals",
+   "company": "Ideals"
+  },
   "illumio": {
    "ats": "ashby",
    "board": "illumio",
@@ -1359,6 +1379,11 @@
    "region": "https://join.linehub.com",
    "company": "Linehub"
   },
+  "linro": {
+   "ats": "ashby",
+   "board": "linro",
+   "company": "Linro"
+  },
   "lio": {
    "ats": "ashby",
    "board": "lio",
@@ -1399,6 +1424,11 @@
    "ats": "ashby",
    "board": "luminovo",
    "company": "Luminovo GmbH"
+  },
+  "luscii": {
+   "ats": "recruitee",
+   "board": "luscii",
+   "company": "Luscii"
   },
   "lyceum": {
    "ats": "ashby",
@@ -1662,6 +1692,11 @@
    "board": "openx",
    "company": "Openx"
   },
+  "optisignsinc": {
+   "ats": "workable",
+   "board": "optisigns-inc",
+   "company": "Optisigns Inc"
+  },
   "optro": {
    "ats": "ashby",
    "board": "optro",
@@ -1879,6 +1914,11 @@
    "ats": "recruitee",
    "board": "rebuy",
    "company": "rebuy"
+  },
+  "recap": {
+   "ats": "ashby",
+   "board": "re-cap",
+   "company": "Re Cap"
   },
   "recaredeutschlandgmbh": {
    "ats": "recruitee",
@@ -2300,6 +2340,11 @@
    "ats": "ashby",
    "board": "temporal",
    "company": "Temporal Technologies"
+  },
+  "tenex": {
+   "ats": "ashby",
+   "board": "tenex",
+   "company": "Tenex"
   },
   "tensordyne": {
    "ats": "greenhouse",
@@ -2752,7 +2797,7 @@
   "arcintelligencegmbh": "2026-11-22",
   "argoexperts": "2026-11-22",
   "arksoftwaregmbh": "2026-11-06",
-  "aroundhome": "2026-11-02",
+  "aroundhome": "2026-12-02",
   "artsciencenodeberlinasn": "2026-11-16",
   "atolls": "2026-10-31",
   "augleticsgmbh": "2026-11-30",
@@ -2762,6 +2807,7 @@
   "awtomated": "2026-11-09",
   "ayunis": "2026-11-04",
   "b2venturegmbh": "2026-11-05",
+  "babelforcegmbh": "2026-12-02",
   "baeshsocialug": "2026-11-13",
   "bankingconsultexecutivesearch": "2026-11-18",
   "bankofcommunicationsfrankfurtbranch": "2026-11-03",
@@ -2801,6 +2847,7 @@
   "catapultsports": "2026-11-04",
   "catonetworks": "2026-11-16",
   "cddsag": "2026-10-28",
+  "celllabs": "2026-12-02",
   "celonis": "2026-11-26",
   "cepastudyabroadterraeducationeuropegmbh": "2026-11-09",
   "chameleonpharmaconsulting": "2026-11-12",
@@ -2911,6 +2958,7 @@
   "freenow": "2026-11-26",
   "freshcellssystemsengineeringgmbh": "2026-11-03",
   "funded": "2026-11-03",
+  "futuredemand": "2026-12-02",
   "gameduell": "2026-11-17",
   "gasfin": "2026-11-20",
   "gasolina": "2026-11-23",
@@ -2928,6 +2976,7 @@
   "glsnxt": "2026-11-26",
   "goegmbh": "2026-11-15",
   "gravity9": "2026-11-21",
+  "greenfieldcapitalmanagementgmbh": "2026-12-02",
   "greenventorygmbh": "2026-11-17",
   "grip": "2026-10-27",
   "gtmbase": "2026-11-22",
@@ -2966,7 +3015,7 @@
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
   "itq": "2026-10-27",
-  "jawbuddy": "2026-11-02",
+  "jawbuddy": "2026-12-02",
   "jetbrains": "2026-11-26",
   "joinmytrip": "2026-11-22",
   "joy": "2026-11-20",
@@ -2996,8 +3045,8 @@
   "logisticaos": "2026-11-17",
   "loopforgelab": "2026-11-13",
   "lufthansainnovationhubgmbh": "2026-11-17",
-  "luscii": "2026-10-29",
   "luxexperience": "2026-11-11",
+  "maesn": "2026-12-02",
   "magazinogmbh": "2026-11-26",
   "maia": "2026-12-01",
   "makersitegmbh": "2026-11-26",
@@ -3023,7 +3072,7 @@
   "mobileye": "2026-11-26",
   "mollie": "2026-11-14",
   "momox": "2026-11-09",
-  "moniepoint": "2026-10-30",
+  "moniepoint": "2026-12-02",
   "montuuk": "2026-11-04",
   "moonfare": "2026-10-27",
   "mooretk": "2026-11-22",
@@ -3144,13 +3193,14 @@
   "secondfoundation": "2026-11-10",
   "seqanagmbh": "2026-11-30",
   "seragruppe": "2026-11-04",
-  "shopfully": "2026-10-30",
+  "shopfully": "2026-12-02",
   "sidekicknetworkgmbhcokg": "2026-11-06",
   "sidessimplydeliverygmbh": "2026-11-26",
   "sidestream": "2026-11-20",
   "siena": "2026-11-07",
   "simirealitymotionsystemsgmbh": "2026-11-29",
   "simpsonstrongtiegmbh": "2026-11-12",
+  "simscale": "2026-12-02",
   "simscalegmbh": "2026-11-27",
   "sineengineering": "2026-11-07",
   "skailark": "2026-11-26",

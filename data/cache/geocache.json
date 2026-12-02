@@ -460,6 +460,12 @@
 "lon": -1.5105,
 "state": "GB-ENG"
 },
+"*|croydon office": {
+"cc": "gb",
+"lat": 51.3765,
+"lon": -0.1013,
+"state": "GB-ENG"
+},
 "*|dale, indiana": {
 "cc": "us",
 "lat": 38.1689,
@@ -480,6 +486,12 @@
 "cc": "gb",
 "lat": 53.3402,
 "lon": -2.633
+},
+"*|dartford": {
+"cc": "gb",
+"lat": 51.4443,
+"lon": 0.2181,
+"state": "GB-ENG"
 },
 "*|davos": {
 "cc": "ch",
@@ -512,6 +524,12 @@
 "cc": "nl",
 "lat": 52.0749,
 "lon": 4.2697
+},
+"*|derby": {
+"cc": "gb",
+"lat": 52.9142,
+"lon": -1.472,
+"state": "GB-ENG"
 },
 "*|dundee": {
 "cc": "gb",
@@ -1190,6 +1208,12 @@
 "lat": 48.8651,
 "lon": 2.3196
 },
+"*|neno hq": {
+"cc": "mw",
+"lat": -15.3869,
+"lon": 34.652,
+"state": "MW-NE"
+},
 "*|netherlands": {
 "cc": "nl",
 "lat": 52.2435,
@@ -1260,6 +1284,12 @@
 "lat": 56.7353,
 "lon": -2.8684,
 "state": "GB-SCT"
+},
+"*|norfolk": {
+"cc": "gb",
+"lat": 52.6667,
+"lon": 1.0,
+"state": "GB-ENG"
 },
 "*|norwich, united kingdom": {
 "cc": "gb",
@@ -1892,6 +1922,12 @@
 "lat": 52.3073,
 "lon": 5.0421,
 "state": "NL-NH"
+},
+"*|welcome building": {
+"cc": "gb",
+"lat": 51.4517,
+"lon": -2.5781,
+"state": "GB-ENG"
 },
 "*|westminster": {
 "cc": "gb",
@@ -2835,6 +2871,12 @@
 "lon": 8.6667,
 "state": "DE-HE"
 },
+"de|lauter": {
+"cc": "de",
+"lat": 49.9723,
+"lon": 10.7863,
+"state": "DE-BY"
+},
 "de|leinfelden-echterdingen": {
 "cc": "de",
 "lat": 48.6902,
@@ -3183,6 +3225,12 @@
 "lat": 53.5367,
 "lon": 7.9467,
 "state": "DE-NI"
+},
+"de|schwabing-west": {
+"cc": "de",
+"lat": 48.1683,
+"lon": 11.5699,
+"state": "DE-BY"
 },
 "de|schwieberdingen": {
 "cc": "de",
