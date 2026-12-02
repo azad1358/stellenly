@@ -228,6 +228,12 @@
 "lat": 47.8347,
 "lon": 0.7526
 },
+"*|best, north brabant": {
+"cc": "nl",
+"lat": 51.5159,
+"lon": 5.3964,
+"state": "NL-NB"
+},
 "*|bicester": {
 "cc": "gb",
 "lat": 51.8988,
@@ -1672,6 +1678,7 @@
 "lon": -1.7769,
 "state": "GB-ENG"
 },
+"*|some unzer locations": null,
 "*|sophia antipolis": {
 "cc": "fr",
 "lat": 43.6195,
