@@ -960,6 +960,11 @@
    "board": "founders-factory",
    "company": "Founders Factory"
   },
+  "freiheitcomtechnologies": {
+   "ats": "lever",
+   "board": "freiheit-2",
+   "company": "freiheit.com technologies"
+  },
   "furo": {
    "ats": "ashby",
    "board": "furo",
@@ -1305,6 +1310,11 @@
    "board": "keyloop",
    "company": "Keyloop"
   },
+  "keywordsintl1": {
+   "ats": "workable",
+   "board": "keywords-intl1",
+   "company": "Keywords Intl1"
+  },
   "klim": {
    "ats": "ashby",
    "board": "klim",
@@ -1360,6 +1370,11 @@
    "ats": "ashby",
    "board": "langchain",
    "company": "LangChain"
+  },
+  "legalfly": {
+   "ats": "recruitee",
+   "board": "legalfly",
+   "company": "LEGALFLY"
   },
   "legora": {
    "ats": "ashby",
@@ -2828,7 +2843,7 @@
   "airwallex": "2026-10-29",
   "alago": "2026-11-18",
   "alaika": "2026-10-30",
-  "alephalpha": "2026-10-27",
+  "alephalpha": "2026-12-03",
   "allunitygmbh": "2026-11-22",
   "allyourbi": "2026-10-27",
   "alpamihospitalitygmbh": "2026-11-25",
@@ -3079,6 +3094,7 @@
   "kdpharmagroup": "2026-11-19",
   "keepersecurity": "2026-11-18",
   "kickdowngmbh": "2026-10-29",
+  "kinly": "2026-12-03",
   "kittl": "2026-10-27",
   "koboldmetals": "2026-11-14",
   "kolibrigames": "2026-11-26",
@@ -3097,6 +3113,7 @@
   "logicc": "2026-10-27",
   "logicmonitor": "2026-10-27",
   "logisticaos": "2026-11-17",
+  "logivations": "2026-12-03",
   "loopforgelab": "2026-11-13",
   "lufthansainnovationhubgmbh": "2026-11-17",
   "luxexperience": "2026-11-11",

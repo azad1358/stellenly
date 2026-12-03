@@ -1140,6 +1140,12 @@
 "lat": 45.7578,
 "lon": 4.832
 },
+"*|maastricht": {
+"cc": "nl",
+"lat": 50.858,
+"lon": 5.697,
+"state": "NL-LI"
+},
 "*|maastricht, limburg": {
 "cc": "nl",
 "lat": 50.8512,
