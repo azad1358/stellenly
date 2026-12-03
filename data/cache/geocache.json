@@ -138,6 +138,12 @@
 "lon": 8.5254,
 "state": "CH-ZG"
 },
+"*|bad oldesloe": {
+"cc": "de",
+"lat": 53.8097,
+"lon": 10.3734,
+"state": "DE-SH"
+},
 "*|baden": {
 "cc": "at",
 "lat": 48.0077,
@@ -844,6 +850,12 @@
 "lon": 9.5093,
 "state": "DE-HE"
 },
+"*|ipswich": {
+"cc": "gb",
+"lat": 52.0579,
+"lon": 1.1528,
+"state": "GB-ENG"
+},
 "*|ireland, switzerland": {
 "cc": "ie",
 "lat": 53.3206,
@@ -937,6 +949,12 @@
 "cc": "ch",
 "lat": 46.5218,
 "lon": 6.6327
+},
+"*|le mans": {
+"cc": "fr",
+"lat": 48.0074,
+"lon": 0.1968,
+"state": "FR-PDL"
 },
 "*|leamington spa, england": {
 "cc": "gb",
@@ -1203,6 +1221,12 @@
 "cc": "gb",
 "lat": 51.5183,
 "lon": -0.0891
+},
+"*|mumbai": {
+"cc": "in",
+"lat": 19.055,
+"lon": 72.8692,
+"state": "IN-MH"
 },
 "*|naarden, noord-holland, netherlands": {
 "cc": "nl",
@@ -1769,6 +1793,12 @@
 "lat": 52.08,
 "lon": 4.3113
 },
+"*|tipton": {
+"cc": "us",
+"lat": 40.2899,
+"lon": -86.0584,
+"state": "US-IN"
+},
 "*|toulouse": {
 "cc": "fr",
 "lat": 43.6045,
@@ -1892,6 +1922,12 @@
 "cc": "nl",
 "lat": 52.0907,
 "lon": 5.1216
+},
+"*|vaires-sur-marne": {
+"cc": "fr",
+"lat": 48.8734,
+"lon": 2.6397,
+"state": "FR-IDF"
 },
 "*|veenendaal": {
 "cc": "nl",
@@ -2026,6 +2062,12 @@
 "lat": 51.7822,
 "lon": 5.1898
 },
+"*|zoetermeer": {
+"cc": "nl",
+"lat": 52.0623,
+"lon": 4.4878,
+"state": "NL-ZH"
+},
 "*|zoetermeer, zuid-holland, netherlands": {
 "cc": "nl",
 "lat": 52.0623,
@@ -2134,6 +2176,12 @@
 "lat": 50.8604,
 "lon": 9.6768,
 "state": "DE-HE"
+},
+"de|bad oldesloe": {
+"cc": "de",
+"lat": 53.8097,
+"lon": 10.3734,
+"state": "DE-SH"
 },
 "de|bad salzungen": {
 "cc": "de",
@@ -3117,6 +3165,12 @@
 "cc": "de",
 "lat": 48.8909,
 "lon": 8.7026,
+"state": "DE-BW"
+},
+"de|plochingen": {
+"cc": "de",
+"lat": 48.7215,
+"lon": 9.4165,
 "state": "DE-BW"
 },
 "de|potsdam": {

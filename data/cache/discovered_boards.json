@@ -229,6 +229,11 @@
    "board": "artefactlinkedin",
    "company": "Artefactlinkedin"
   },
+  "artemis": {
+   "ats": "ashby",
+   "board": "artemis",
+   "company": "Artemis"
+  },
   "artificial": {
    "ats": "ashby",
    "board": "artificial",
@@ -455,6 +460,11 @@
    "board": "cinder",
    "company": "Cinder"
   },
+  "circonomit": {
+   "ats": "workable",
+   "board": "circonomit",
+   "company": "Circonomit"
+  },
   "circuithub": {
    "ats": "ashby",
    "board": "circuithub",
@@ -504,6 +514,11 @@
    "ats": "lever",
    "board": "companial",
    "company": "Companial"
+  },
+  "companiongroupltd": {
+   "ats": "recruitee",
+   "board": "companiongroupltd",
+   "company": "Companion Group Ltd"
   },
   "comstructict": {
    "ats": "ashby",
@@ -572,6 +587,11 @@
    "board": "dandy",
    "company": "Dandy"
   },
+  "dash0": {
+   "ats": "ashby",
+   "board": "dash0",
+   "company": "Dash0"
+  },
   "dataguard": {
    "ats": "ashby",
    "board": "dataguard",
@@ -591,6 +611,11 @@
    "ats": "ashby",
    "board": "dedale-intelligence",
    "company": "Dedale Intelligence"
+  },
+  "deephealth": {
+   "ats": "recruitee",
+   "board": "deephealth",
+   "company": "DeepHealth"
   },
   "deepsetai": {
    "ats": "ashby",
@@ -996,6 +1021,11 @@
    "board": "grubel",
    "company": "Grubel"
   },
+  "gumgum": {
+   "ats": "greenhouse",
+   "board": "gumgum",
+   "company": "Gumgum"
+  },
   "gurobioptimization": {
    "ats": "lever",
    "board": "GurobiOptimization",
@@ -1351,6 +1381,11 @@
    "board": "lexroom",
    "company": "Lexroom"
   },
+  "lightinc": {
+   "ats": "ashby",
+   "board": "light-inc",
+   "company": "Light Inc"
+  },
   "lightspeedhq": {
    "ats": "ashby",
    "board": "lightspeedhq",
@@ -1681,6 +1716,11 @@
    "ats": "recruitee",
    "board": "onemobility",
    "company": "One Mobility"
+  },
+  "onetrust": {
+   "ats": "greenhouse",
+   "board": "onetrust",
+   "company": "onetrust"
   },
   "ontargetcommunications": {
    "ats": "recruitee",
@@ -2207,6 +2247,11 @@
    "ats": "ashby",
    "board": "spaitial",
    "company": "Spaitial"
+  },
+  "speexx": {
+   "ats": "workable",
+   "board": "speexx",
+   "company": "Speexx"
   },
   "sportalliancegmbh": {
    "ats": "lever",
@@ -2824,7 +2869,7 @@
   "bedfordconsulting": "2026-11-22",
   "beducatedgmbh": "2026-11-22",
   "beforeeightgroupgmbh": "2026-11-12",
-  "beneeringgmbh": "2026-11-03",
+  "beneeringgmbh": "2026-12-03",
   "berlinmetropolitanschool": "2026-11-17",
   "betterdocgmbh": "2026-11-27",
   "beyondservicegmbh": "2026-10-27",
@@ -2889,6 +2934,7 @@
   "cuculusgmbh": "2026-11-13",
   "curevisiongmbh": "2026-11-22",
   "customssupportgroup": "2026-10-27",
+  "cypherconsultingeurope": "2026-12-03",
   "d11zventures": "2026-11-18",
   "darkmatterggmbh": "2026-11-06",
   "databricks": "2026-11-26",
@@ -2896,7 +2942,6 @@
   "datadog": "2026-11-05",
   "dataiku": "2026-11-29",
   "deepbluerecruitment": "2026-11-12",
-  "deephealth": "2026-11-03",
   "deepl": "2026-11-18",
   "deepsense": "2026-11-22",
   "deliveroo": "2026-11-13",
@@ -2964,6 +3009,7 @@
   "freenow": "2026-11-26",
   "freshcellssystemsengineeringgmbh": "2026-11-03",
   "funded": "2026-11-03",
+  "futurail": "2026-12-03",
   "futuredemand": "2026-12-02",
   "gameduell": "2026-11-17",
   "gasfin": "2026-11-20",
@@ -2997,6 +3043,7 @@
   "hellofresh": "2026-11-26",
   "hemaelectronicgmbh": "2026-11-06",
   "hillsideassetslimited": "2026-11-11",
+  "hivebuy": "2026-12-03",
   "holidu": "2026-11-05",
   "homecomanagementgmbh": "2026-11-22",
   "hopnug": "2026-10-27",
@@ -3036,6 +3083,7 @@
   "koboldmetals": "2026-11-14",
   "kolibrigames": "2026-11-26",
   "konfettigmbh": "2026-10-27",
+  "kryptostechnologieslimited": "2026-12-03",
   "l1vegmbh": "2026-11-29",
   "lanesplanes": "2026-11-15",
   "langdock": "2026-11-06",
@@ -3104,7 +3152,7 @@
   "nickel": "2026-11-23",
   "nmcsa": "2026-11-30",
   "nmi": "2026-11-26",
-  "nomios": "2026-10-27",
+  "nomios": "2026-12-03",
   "northbound": "2026-11-30",
   "notion": "2026-11-08",
   "novantaeuropegmbh": "2026-11-16",
@@ -3122,7 +3170,7 @@
   "organifarms": "2026-11-13",
   "ostrom": "2026-10-27",
   "overflygmbh": "2026-11-22",
-  "oviva": "2026-10-27",
+  "oviva": "2026-12-03",
   "oysterbayventurecapital": "2026-11-04",
   "p3a": "2026-11-26",
   "paicon": "2026-10-27",
@@ -3158,7 +3206,7 @@
   "processgmbh": "2026-11-22",
   "productsup": "2026-11-11",
   "progynyglobal": "2026-11-06",
-  "prolific": "2026-10-28",
+  "prolific": "2026-12-03",
   "promethionindustries": "2026-11-30",
   "prospeumgmbh": "2026-11-22",
   "pt1": "2026-10-30",
@@ -3178,6 +3226,7 @@
   "remove": "2026-11-02",
   "replug": "2026-10-27",
   "researchgate": "2026-11-01",
+  "resiliencecare": "2026-12-03",
   "retoriogmbh": "2026-11-29",
   "rhymeqtechnologiesgmbh": "2026-11-16",
   "riiico": "2026-10-27",
@@ -3190,6 +3239,7 @@
   "rubrik": "2026-11-13",
   "rubygmbh": "2026-10-27",
   "salesplaybookag": "2026-11-22",
+  "samedigmbh": "2026-12-03",
   "samsara": "2026-11-29",
   "samsungsdseuropeltdgermanbranchlogisticsdivision": "2026-11-18",
   "sbrinternationalgmbh": "2026-11-05",
@@ -3232,6 +3282,7 @@
   "stackginigmbh": "2026-11-29",
   "staffbase": "2026-11-26",
   "startstepsdigitaleducationgmbh": "2026-10-29",
+  "starttofinishconsultinggmbh": "2026-12-03",
   "statista": "2026-11-26",
   "stealthstartupmobilityberlin": "2026-11-22",
   "stelldirvorgmbh": "2026-11-06",
@@ -3239,7 +3290,7 @@
   "sumup": "2026-11-26",
   "supabase": "2026-11-03",
   "superchat": "2026-11-30",
-  "superhuman": "2026-10-27",
+  "superhuman": "2026-12-03",
   "surgeaerogmbh": "2026-11-03",
   "swisspeakpartnersgmbh": "2026-10-27",
   "synthesia": "2026-11-08",
@@ -3251,12 +3302,13 @@
   "tarebase": "2026-10-30",
   "tavily": "2026-11-13",
   "taxforceservices": "2026-11-12",
-  "teampicnic": "2026-11-03",
+  "teampicnic": "2026-12-03",
   "techbizglobal": "2026-11-13",
   "techtivegamesgmbh": "2026-11-11",
   "tempotrainingconsulting": "2026-11-16",
   "teneo": "2026-11-27",
   "termios": "2026-10-27",
+  "terraoneclimatesolutionsgmbh": "2026-12-03",
   "tetheroperationslimited": "2026-11-26",
   "thebettercat": "2026-11-14",
   "theconfigteam": "2026-11-27",
@@ -3289,6 +3341,7 @@
   "vexcashag": "2026-11-04",
   "viahealthtech": "2026-11-05",
   "vicoland": "2026-11-26",
+  "vikingemea": "2026-12-03",
   "vinteden": "2026-11-26",
   "vio": "2026-10-27",
   "viralapp": "2026-11-08",
