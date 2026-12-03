@@ -1,6 +1,35 @@
 {
  "items": [
   {
+   "title": "Security incident knocks out Germany’s Deutschlandticket app",
+   "summary": "The Deutschlandticket app has been down for days after a security incident. Here's how to buy a new ticket, prove you've paid and avoid trouble with inspectors while the fix drags on.",
+   "source": "The Local Germany",
+   "link": "https://www.thelocal.de/20261203/security-incident-knocks-out-germanys-deutschlandticket-app",
+   "date": "2026-12-03T12:12:12+01:00",
+   "topic": "living",
+   "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/580830731.jpg@webp"
+  },
+  {
+   "title": "New Report Highlights Career Hurdles for Young People with Disabilities",
+   "summary": "A Federal Employment Agency (Bundesagentur für Arbeit - BA) report shows that 35 percent of unemployed youth under 25 with severe disabilities lack a school degree. In November 2026, 8,400 young people with severe disabilities were registered as unemployed, facing higher long-term unemployment risks. The BA is currently hosting a digital action week to help these job seekers connect with employers and promote inclusive training.",
+   "source": "Bundesagentur für Arbeit",
+   "link": "https://www.arbeitsagentur.de/presse/2026-48-woche-der-menschen-mit-behinderungen-junge-schwerbehinderte-starten-oft-ohne-abschluss-ins-berufsleben",
+   "date": "2026-12-03T12:00:00+00:00",
+   "topic": "ba",
+   "image": null,
+   "title_de": "Woche der Menschen mit Behinderungen: Junge Schwerbehinderte starten oft ohne Abschluss ins Berufsleben",
+   "translated": true
+  },
+  {
+   "title": "What's considered a good salary in Germany in 2027?",
+   "summary": "As we head into a new year, we look at what a comfortable salary might look like in Germany in 2027.",
+   "source": "The Local Germany",
+   "link": "https://www.thelocal.de/20261203/whats-considered-a-good-salary-in-germany-in-2027",
+   "date": "2026-12-03T10:45:48+01:00",
+   "topic": "jobs",
+   "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/636001792.jpg@webp"
+  },
+  {
    "title": "Germany's In-Demand Jobs for 2027: 157 Shortage Occupations, and Foreign Workers Behind All of Their Growth",
    "summary": "",
    "source": "SchengenVisaInfo",
