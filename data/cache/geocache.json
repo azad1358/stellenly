@@ -11,6 +11,12 @@
 "lat": 48.8765,
 "lon": 2.3252
 },
+"*|aberdeen": {
+"cc": "gb",
+"lat": 57.1482,
+"lon": -2.0928,
+"state": "GB-SCT"
+},
 "*|abingdon": {
 "cc": "gb",
 "lat": 51.6715,
@@ -18,6 +24,12 @@
 "state": "GB-ENG"
 },
 "*|addlestone, richmond upon thames, united kingdom": null,
+"*|adliswil": {
+"cc": "ch",
+"lat": 47.3118,
+"lon": 8.5249,
+"state": "CH-ZH"
+},
 "*|aesch": {
 "cc": "ch",
 "lat": 47.4682,
@@ -690,6 +702,7 @@
 "lat": 51.5074,
 "lon": -0.1278
 },
+"*|gbr - remote": null,
 "*|geldermalsen": {
 "cc": "nl",
 "lat": 51.8826,
@@ -762,6 +775,12 @@
 "cc": "ca",
 "lat": 44.6486,
 "lon": -63.5859
+},
+"*|happl hq": {
+"cc": "at",
+"lat": 48.2222,
+"lon": 14.4779,
+"state": "AT-4"
 },
 "*|harlow": {
 "cc": "gb",
@@ -928,6 +947,12 @@
 "lon": 8.1123,
 "state": "DE-RP"
 },
+"*|landstuhl, ae": {
+"cc": "de",
+"lat": 49.4143,
+"lon": 7.5722,
+"state": "DE-RP"
+},
 "*|launceston": {
 "cc": "au",
 "lat": -41.4341,
@@ -1001,6 +1026,12 @@
 "cc": "gb",
 "lat": 53.2294,
 "lon": -0.5405
+},
+"*|lincoln, ne": {
+"cc": "us",
+"lat": 40.8089,
+"lon": -96.7078,
+"state": "US-NE"
 },
 "*|liverpool": {
 "cc": "gb",
@@ -1955,6 +1986,12 @@
 "lat": 51.8313,
 "lon": 5.2575
 },
+"*|wallingford": {
+"cc": "us",
+"lat": 41.4564,
+"lon": -72.8239,
+"state": "US-CT"
+},
 "*|ware": {
 "cc": "us",
 "lat": 31.1727,
@@ -2041,6 +2078,12 @@
 "lon": -72.5512
 },
 "*|work from home - us": null,
+"*|world": {
+"cc": "us",
+"lat": 38.8988,
+"lon": -77.0426,
+"state": "US-DC"
+},
 "*|york": {
 "cc": "gb",
 "lat": 53.9657,
@@ -2926,6 +2969,18 @@
 "lon": 8.1123,
 "state": "DE-RP"
 },
+"de|landshut": {
+"cc": "de",
+"lat": 48.5362,
+"lon": 12.1517,
+"state": "DE-BY"
+},
+"de|landstuhl": {
+"cc": "de",
+"lat": 49.4143,
+"lon": 7.5722,
+"state": "DE-RP"
+},
 "de|langen": {
 "cc": "de",
 "lat": 49.9915,
@@ -3136,6 +3191,12 @@
 "lat": 53.139,
 "lon": 8.2146,
 "state": "DE-NI"
+},
+"de|oranienburg": {
+"cc": "de",
+"lat": 52.7529,
+"lon": 13.2458,
+"state": "DE-BB"
 },
 "de|osnabrück": {
 "cc": "de",
