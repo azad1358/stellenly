@@ -32,11 +32,11 @@ window.SITE_CONFIG = {
   // Running costs, shown honestly. "now" = what we pay today (free tiers where possible),
   // "grow" = what it costs once traffic outgrows the free tiers. Update by hand.
   COSTS: [
-    { label: "Domain (stellenly.com)", now: 1.5, grow: 1.5 },
-    { label: "Job database (Supabase)", now: 0, grow: 25, note: "free tier today, Pro plan as we grow" },
-    { label: "AI job checks (Gemini)", now: 0, grow: 15, note: "free tier today, rate-limited" },
-    { label: "Email job alerts", now: 0, grow: 10, note: "planned" },
-    { label: "Hosting & updates (GitHub)", now: 0, grow: 0 },
+    { label: "Domain (stellenly.com)", eur: 1.5 },
+    { label: "Job database (Supabase)", eur: 25, note: "Pro plan" },
+    { label: "AI job checks (Gemini)", eur: 15, note: "paid tier, no rate limits" },
+    { label: "Email job alerts", eur: 10, note: "planned" },
+    { label: "Hosting & updates (GitHub)", eur: 0 },
   ],
   HOURS_PER_MONTH: 25,            // unpaid time for development, data checks and guides
   MONTHLY_GOAL_EUR: 50,

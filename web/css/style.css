@@ -145,6 +145,19 @@ h1, h2, h3 { line-height: 1.25; }
   margin-bottom: 12px; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .nudge p { margin: 0; }
 
+/* First-visit donation note (app.js donateToast) */
+.donate-toast { position: fixed; right: 16px; bottom: 16px; z-index: 50; max-width: 340px; background: var(--surface);
+  color: var(--text); border: 1px solid var(--border); border-top: 3px solid var(--support); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 14px 16px; font-size: 0.9rem; animation: donate-in .3s ease-out; }
+.donate-toast p { margin: 0 22px 12px 0; color: var(--muted); }
+.donate-toast p b { display: block; color: var(--text); margin-bottom: 4px; font-size: 0.95rem; }
+.donate-toast span { display: flex; gap: 8px; flex-wrap: wrap; }
+.donate-x { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted); cursor: pointer;
+  font-size: 0.9rem; padding: 4px; line-height: 1; }
+@keyframes donate-in { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .donate-toast { animation: none; } }
+@media (max-width: 480px) { .donate-toast { left: 16px; right: 16px; max-width: none; } }
+
 /* Results */
 .results { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .job { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
@@ -1003,7 +1016,7 @@ a.place-tile:hover { border-color: var(--accent); box-shadow: 0 6px 22px -14px r
 .header-end { margin-left: auto; }
 .header-row > .updated-pill { margin: 0 auto; }
 .header-row > .updated-pill:not([hidden]) + .header-end { margin-left: 0; }
-@media (max-width: 1150px) { .updated-pill .upd { display: none; } }
+@media (max-width: 1440px) { .updated-pill .upd { display: none; } }
 @media (max-width: 760px) { .updated-pill { display: none !important; } }
 @media (max-width: 760px) {
   .site-header .wrap { padding: 0 12px; }
@@ -1668,3 +1681,11 @@ body:has(.map-page) .site-footer, body:has(.map-page) .fab, body:has(.map-page) 
 .news-page .sec-head h2 { scroll-margin-top: 80px; }
 .news-page .sec-block { scroll-margin-top: 72px; }
 .news-note { margin: 32px 0 8px; max-width: 760px; }
+.news-text.news-in { animation: news-fade .5s ease-out; }
+.news-line.scrolls .news-text.news-in { animation: news-fade .5s ease-out, news-scroll var(--dur, 12s) ease-in-out 2s infinite alternate; }
+@keyframes news-fade { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .news-text.news-in { animation: none; } }
+/* Header on laptops and tablets: the nav links need the room (Instagram/Facebook stay in the footer) */
+@media (max-width: 1280px) { .header-end .social { display: none; } }
+@media (max-width: 1240px) { .updated-pill, .header-end .odo { display: none !important; } }
+@media (max-width: 1000px) { .header-actions .nav-link { display: none; } .nav-menu .m-only { display: block !important; } }

@@ -1132,20 +1132,43 @@
     $("#nudge-close").onclick = () => { box.hidden = true; };
   }
 
+  const monthlyCost = () => (C.COSTS || []).reduce((s, c) => s + Number(c.eur || 0), 0);
+
+  // First visit only: a small corner note asking for a donation (remembered in this browser, never shown again).
+  function donateToast() {
+    if (!C.KOFI_URL || store.get("donateAsked", false)) return;
+    setTimeout(() => {
+      store.set("donateAsked", true);
+      const box = document.createElement("div");
+      box.className = "donate-toast";
+      box.setAttribute("role", "dialog");
+      box.setAttribute("aria-label", "Support Stellenly");
+      box.innerHTML = `<button type="button" class="donate-x" aria-label="Close">✕</button>
+        <p><b>☕ Keep Stellenly running</b>Free, no ads, no cookies. Running it costs about
+          €${Math.round(monthlyCost())} a month. A small donation keeps it online and growing.</p>
+        <span><a class="btn support small" href="${esc(C.KOFI_URL)}" target="_blank" rel="noopener">Support on Ko-fi</a>
+        <button type="button" class="btn ghost small donate-later">Not now</button></span>`;
+      const close = () => box.remove();
+      box.querySelector(".donate-x").onclick = close;
+      box.querySelector(".donate-later").onclick = close;
+      box.querySelector("a").addEventListener("click", () => { track("kofi-toast"); close(); });
+      document.body.append(box);
+    }, 6000);
+  }
+
   function costsHtml() {
     const costs = C.COSTS || [];
     const eur = (n) => `€${Number(n).toFixed(n % 1 ? 2 : 0)}`;
     const rows = costs.map((c) => `<tr><td>${esc(c.label)}${c.note ? `<small>${esc(c.note)}</small>` : ""}</td>
-        <td>${eur(c.now || 0)}</td><td>${eur(c.grow ?? c.now ?? 0)}</td></tr>`).join("");
-    const now = costs.reduce((s, c) => s + Number(c.now || 0), 0);
-    const grow = costs.reduce((s, c) => s + Number(c.grow ?? c.now ?? 0), 0);
+        <td>${eur(c.eur || 0)}</td></tr>`).join("");
+    const total = monthlyCost();
     const hours = C.HOURS_PER_MONTH ? `<tr class="time"><td>Development, data checks &amp; guides<small>unpaid</small></td>
-        <td colspan="2">~${C.HOURS_PER_MONTH} h / month</td></tr>` : "";
+        <td>~${C.HOURS_PER_MONTH} h / month</td></tr>` : "";
     const goal = C.MONTHLY_GOAL_EUR || 0, raised = C.RAISED_THIS_MONTH_EUR || 0;
     const pct = goal ? Math.min(100, Math.round((raised / goal) * 100)) : 0;
-    return `<table class="cost-table"><thead><tr><th></th><th>Today</th><th>To keep growing</th></tr></thead>
+    return `<table class="cost-table"><thead><tr><th></th><th>Per month</th></tr></thead>
       <tbody>${rows}${hours}</tbody>
-      <tfoot><tr><td>Per month</td><td>${eur(now)}</td><td>${eur(grow)}</td></tr></tfoot></table>
+      <tfoot><tr><td>Total per month</td><td>${eur(total)}</td></tr></tfoot></table>
       ${goal ? `<div class="goal"><div class="goal-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${raised}"><span style="width:${pct}%"></span></div>
       <p><b>€${raised}</b> of €${goal} raised this month</p></div>` : ""}`;
   }
@@ -1180,23 +1203,34 @@
     renderStats();
   }
 
-  // The latest story under the header (data/news-latest.json, built with news.html by build/build_site.py).
-  // A static file: no database request. Long headlines scroll slowly unless the visitor prefers less motion.
+  // The latest stories under the header (data/news-latest.json, built with news.html by build/build_site.py), one at
+  // a time, the next every 30 seconds. A static file: no database request. Long headlines scroll slowly unless the
+  // visitor prefers less motion.
+  const NEWS_EVERY_MS = 30000;
   async function loadNewsLine() {
     const line = $("#news-line");
     if (!line) return;
-    try {
-      const n = await (await fetch(`${BASE}data/news-latest.json`)).json();
-      if (!n || !n.title) return;
-      $(".news-text", line).textContent = `${n.title} · ${n.source}`;
+    let list;
+    try { list = await (await fetch(`${BASE}data/news-latest.json`)).json(); } catch { return; }
+    list = (Array.isArray(list) ? list : [list]).filter((n) => n && n.title); // older builds wrote one story
+    if (!list.length) return;
+    const track = $(".news-track", line), text = $(".news-text", line);
+    let i = 0;
+    const show = () => {
+      const n = list[i % list.length];
+      line.classList.remove("scrolls");
+      text.textContent = `${n.title} · ${n.source}`;
       line.hidden = false;
-      const track = $(".news-track", line), text = $(".news-text", line);
+      text.classList.remove("news-in"); void text.offsetWidth; text.classList.add("news-in"); // restart the fade-in
       if (text.scrollWidth > track.clientWidth + 4) {
         text.style.setProperty("--dist", `${track.clientWidth - text.scrollWidth}px`);
         text.style.setProperty("--dur", `${Math.max(8, (text.scrollWidth - track.clientWidth) / 25)}s`);
         line.classList.add("scrolls");
       }
-    } catch { /* no news line, the page works without it */ }
+      i++;
+    };
+    show();
+    if (list.length > 1) setInterval(() => { if (!document.hidden) show(); }, NEWS_EVERY_MS);
   }
 
   // ---------------------------------------------------------------- live numbers, AI agents and Stelli (home page)
@@ -1359,6 +1393,7 @@
       root.dataset.theme = dark ? "light" : "dark";
       try { localStorage.setItem("ejg.theme", root.dataset.theme); } catch { /* ignore */ }
     });
+    donateToast();
     if ($("#jd.jp")) return initJobPage($("#jd.jp"));
     if (!$("#results")) return initCards();
     const startJob = new URLSearchParams(location.search).get("job");
