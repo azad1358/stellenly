@@ -1486,10 +1486,10 @@
     // "Get these jobs on Telegram": the bot (supabase/functions/telegram-bot) saves this search for a few minutes
     // and returns a t.me link that hands it over when the visitor presses Start.
     $("#tg-alert").addEventListener("click", async (e) => {
-      const b = e.currentTarget, label = b.textContent;
+      const b = e.currentTarget, text = $(".tg-text", b), label = text.textContent;
       if (DEMO) return;
       track("telegram-alert");
-      b.disabled = true; b.textContent = "Opening Telegram…";
+      b.disabled = true; text.textContent = "Opening Telegram…";
       try {
         const r = await fetch(`${C.SUPABASE_URL.replace(/\/$/, "")}/functions/v1/telegram-bot?link`, {
           method: "POST", headers: { "Content-Type": "application/json" },
@@ -1499,7 +1499,7 @@
         if (!url) throw new Error("no link");
         location.href = url;
       } catch { alert("Sorry, that didn't work. Please try again in a moment."); }
-      finally { b.disabled = false; b.textContent = label; }
+      finally { b.disabled = false; text.textContent = label; }
     });
 
     $("#hired-yes").addEventListener("click", async () => {
