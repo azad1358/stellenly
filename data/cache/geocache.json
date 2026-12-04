@@ -139,6 +139,12 @@
 "lon": 0.8723,
 "state": "GB-ENG"
 },
+"*|aylesbury": {
+"cc": "gb",
+"lat": 51.8161,
+"lon": -0.813,
+"state": "GB-ENG"
+},
 "*|baar": {
 "cc": "ch",
 "lat": 47.1952,
@@ -666,6 +672,12 @@
 "cc": "gb",
 "lat": 51.52,
 "lon": -0.1046
+},
+"*|fontenay-aux-roses": {
+"cc": "fr",
+"lat": 48.7911,
+"lon": 2.287,
+"state": "FR-IDF"
 },
 "*|forcalquier": {
 "cc": "fr",
@@ -2133,6 +2145,12 @@
 "cc": "nl",
 "lat": 52.0623,
 "lon": 4.4878
+},
+"*|zoeterwoude": {
+"cc": "nl",
+"lat": 52.1139,
+"lon": 4.5052,
+"state": "NL-ZH"
 },
 "*|zug": {
 "cc": "ch",
