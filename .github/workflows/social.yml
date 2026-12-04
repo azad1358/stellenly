@@ -4,9 +4,8 @@ name: Social posts
 #   Monday "5 jobs that sponsor your visa", Wednesday a city spotlight, Friday a fact or the Blue Card guide.
 #   1. draft:   makes the images and caption, stores the images on the branch "social-media" (public URLs the
 #               platforms download), and sends a preview to the private Discord channel #social-drafts.
-#   2. publish: waits for the owner's approval (GitHub environment "social", required reviewer), then posts to
-#               Instagram + Facebook (build/instagram_post.py) and reports the links in Discord. A draft older
-#               than a day is never posted.
+#   2. publish: posts to Instagram + Facebook right away, no approval (build/instagram_post.py), and reports the
+#               links in Discord. A draft older than a day is never posted.
 #   Secrets: IG_USER_ID, IG_ACCESS_TOKEN, FB_PAGE_ID, DISCORD_SOCIAL_WEBHOOK_URL, SUPABASE_URL, SUPABASE_ANON_KEY.
 #
 # WHEN (no other workflow calls this one, and it calls none):
@@ -18,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       kind:
-        description: "visa · city · fact (a post, after your approval) · check (only test the token)"
+        description: "visa · city · fact (posts right away) · check (only test the token)"
         type: choice
         options: [visa, city, fact, check]
         default: check
@@ -90,7 +89,6 @@ jobs:
     if: inputs.kind != 'check'
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: social      # pauses here until the owner approves in GitHub
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
