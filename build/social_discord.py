@@ -1,6 +1,6 @@
 """Messages to the private Discord channel #social-drafts (DISCORD_SOCIAL_WEBHOOK_URL) for the "Social posts" workflow.
 
-    python build/social_discord.py draft <post.json> <base_url> <approve_url>   # preview: images + caption + approve link
+    python build/social_discord.py draft <post.json> <base_url> <run_url>       # preview: images + caption + run link
     python build/social_discord.py posted <posted.txt> [outcome]                # the post's links, or why there are none
 """
 from __future__ import annotations
@@ -27,7 +27,7 @@ if __name__ == "__main__":
         p = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
         base = sys.argv[3].rstrip("/")
         send(f"📝 **New {p['kind']} post for {p['date']}**: {len(p['slides'])} image(s)\n"
-             f"✅ Approve or ❌ reject here: <{sys.argv[4]}>\n\n>>> {p['caption']}",
+             f"🚀 Posting now to Instagram and Facebook (no approval needed): <{sys.argv[4]}>\n\n>>> {p['caption']}",
              [{"image": {"url": f"{base}/{s}"}, "url": sys.argv[4]} for s in p["slides"][:10]])  # same url: one gallery
     elif sys.argv[1:2] == ["posted"] and len(sys.argv) in (3, 4):
         links = Path(sys.argv[2]).read_text(encoding="utf-8").split() if Path(sys.argv[2]).exists() else []
