@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "New direct train to link Munich, Innsbruck and Rome from summer 2027",
+   "summary": "Direct trains from Munich to Milan and Rome via Innsbruck are finally due next summer. Here's what that could mean for your weekends, holidays and trips home.",
+   "source": "The Local Germany",
+   "link": "https://www.thelocal.de/20261204/new-direct-train-to-link-munich-innsbruck-and-rome-from-summer-2027",
+   "date": "2026-12-04T11:02:11+01:00",
+   "topic": "living",
+   "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2025/01/AFP__20230707__33N493C__v1__Preview__ItalyTransportRailway.jpg@webp"
+  },
+  {
    "title": "EU agrees on simpler paperwork for car owners moving abroad in Europe",
    "summary": "Having to register your car when moving from one European country to another can prompt some bureaucratic headaches, but the EU has taken action to make the paperwork process easier in future. Although there will be new rules for periodic vehicle checks",
    "source": "The Local Germany",
@@ -1009,17 +1018,6 @@
    "topic": "ba",
    "image": null,
    "title_de": "Chancen für Ausbildungssuchende haben sich weiter verschlechtert",
-   "translated": true
-  },
-  {
-   "title": "IT Outage at Agentur für Arbeit: Extended Deadlines for Job Seekers",
-   "summary": "Due to a technical failure at the Bundesagentur für Arbeit (Federal Employment Agency) between September 30 and October 4, 2026, job seekers who could not submit required notices online will face no disadvantages. Affected individuals can submit their missing notifications, such as jobseeker registrations, until October 9, 2026.",
-   "source": "Bundesagentur für Arbeit",
-   "link": "https://www.arbeitsagentur.de/news/it-stoerung-nachtraegliche-meldungen",
-   "date": "2026-10-05T12:00:00+00:00",
-   "topic": "ba",
-   "image": null,
-   "title_de": "IT-Störung der Online-Services: Informationen zu nachträglichen Meldungen",
    "translated": true
   }
  ],
