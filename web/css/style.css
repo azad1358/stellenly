@@ -125,9 +125,6 @@ h1, h2, h3 { line-height: 1.25; }
 .tag[aria-pressed="true"] .n { color: inherit; opacity: .8; }
 .side-note { font-size: 0.9rem; }
 .side-note p { margin: 4px 0 0; }
-.btn.tg-alert { width: 100%; justify-content: center; background: #229ed9; border-color: #229ed9; color: #fff; font-weight: 600; }
-.btn.tg-alert:hover { background: #1b8bc0; }
-.btn.tg-alert:disabled { opacity: .7; cursor: wait; }
 
 /* Tabs / toolbar */
 .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); }
@@ -645,6 +642,25 @@ main.wrap > .layout { margin-top: 28px; }
 .hero-band .search .btn.primary { background: #4f46e5; color: #fff; }
 .hero-band .search .btn.primary:hover { background: #4338ca; }
 @media (max-width: 860px) { .hero-band .search .btn.primary { padding: 13px 16px; } }
+/* Telegram alert bell next to "Search jobs": hover or focus turns it into the Telegram icon and shows the label */
+.tg-bell { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex: 0 0 auto; min-width: 46px;
+  margin-left: 6px; padding: 0 12px; border: 0; border-radius: 10px; background: #eef0fb; color: #4f46e5; cursor: pointer;
+  font: inherit; font-weight: 600; font-size: .95rem; white-space: nowrap; transition: background .2s, color .2s, gap .2s; }
+.tg-ico { width: 20px; height: 20px; flex: none; }
+.tg-bell .plane, .tg-short { display: none; }
+.tg-text { max-width: 0; overflow: hidden; opacity: 0; transition: max-width .3s ease, opacity .2s; }
+.tg-bell:hover, .tg-bell:focus-visible { background: #229ed9; color: #fff; gap: 8px; outline: none; }
+.tg-bell:hover .bell, .tg-bell:focus-visible .bell { display: none; }
+.tg-bell:hover .plane, .tg-bell:focus-visible .plane { display: block; }
+.tg-bell:hover .tg-text, .tg-bell:focus-visible .tg-text { max-width: 260px; opacity: 1; }
+.tg-bell:disabled { cursor: wait; opacity: .8; }
+@media (max-width: 860px) {   /* phones: no hover, so a short label; sits next to "Search jobs" */
+  .search .btn.primary { flex: 1 1 auto; }
+  .tg-bell { margin: 4px 0 0 6px; gap: 6px; }
+  .tg-short { display: inline; }
+  .tg-bell:hover .tg-text, .tg-bell:focus-visible .tg-text { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .tg-bell, .tg-text { transition: none; } }
 
 /* Job popup: check, salary benchmark, comparison and similar-jobs cards */
 .card-sub { margin: -4px 0 14px; font-size: 0.82rem; color: var(--muted); }
