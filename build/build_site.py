@@ -1713,8 +1713,9 @@ that matters to you, read the German original or ask your Agentur für Arbeit.</
                                         "News for internationals in Germany: visas and the Chancenkarte, housing, moving, "
                                         "jobs and salaries, and the Bundesagentur für Arbeit translated to English.",
                                         body, "news.html", 0, main_class="guides-page news-page"), encoding="utf-8")
-    latest_one = {k: items[0][k] for k in ("title", "link", "source", "date")} if items else None
-    (WEB / "data" / "news-latest.json").write_text(json.dumps(latest_one, ensure_ascii=False), encoding="utf-8")
+    # The news line on the main page rotates through these (web/js/app.js loadNewsLine).
+    latest_few = [{k: it[k] for k in ("title", "link", "source", "date")} for it in items[:10]]
+    (WEB / "data" / "news-latest.json").write_text(json.dumps(latest_few, ensure_ascii=False), encoding="utf-8")
     return "news.html"
 
 
