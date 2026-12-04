@@ -46,7 +46,6 @@ SALARY_PEERS = 15     # similar jobs *with a salary* used for salary stats
 MIN_SALARY_PEERS = 8  # fewer than this: "not enough data to compare"
 MIN_SIM = 0.75        # cosine similarity below this is not a "similar job" (tuned on live data)
 MIN_SALARY_SIM = 0.72 # a bit looser for salary peers: only ~15% of jobs list a salary
-BATCH = 500
 
 
 # ---------------------------------------------------------------- Supabase
@@ -69,16 +68,16 @@ def rest(path: str, params: dict, headers: dict | None = None) -> list[dict]:
 WRITE_BATCH = 100  # insights are ~1 KB per job; 500 per statement could pass the API's 8 s statement timeout
 
 
-def write_insights(rows: list[dict]) -> int:
-    """set_job_insights for one batch; on a statement timeout, halve the batch and try again."""
+def write_insights(rows: list[dict], name: str = "set_job_insights") -> int:
+    """One batch through `name` (set_job_insights or set_job_facts); on a statement timeout, halve it and try again."""
     try:
-        return int(rpc("set_job_insights", {"payload": rows}) or 0)
+        return int(rpc(name, {"payload": rows}) or 0)
     except RuntimeError as err:
         if "57014" not in str(err) or len(rows) == 1:
             raise
         half = len(rows) // 2
         print(f"  timeout writing {len(rows)} jobs, retrying as {half} + {len(rows) - half}")
-        return write_insights(rows[:half]) + write_insights(rows[half:])
+        return write_insights(rows[:half], name) + write_insights(rows[half:], name)
 
 
 def rpc(name: str, body: dict) -> str:
@@ -569,8 +568,8 @@ def main() -> None:
     written = sum(write_insights(rows[i:i + WRITE_BATCH]) for i in range(0, len(rows), WRITE_BATCH))
     print(f"Wrote insights for {written} jobs (unchanged ones are skipped)")
     if corrections:
-        fixed = sum(int(rpc("set_job_facts", {"payload": corrections[i:i + BATCH]}) or 0)
-                    for i in range(0, len(corrections), BATCH))
+        fixed = sum(write_insights(corrections[i:i + WRITE_BATCH], "set_job_facts")
+                    for i in range(0, len(corrections), WRITE_BATCH))
         print(f"Corrected German level / salary / visa for {fixed} jobs (LLM, checked against quotes)")
     if layout:
         print(f"Job map: positions for {int(rpc('set_job_map', {'payload': layout}) or 0)} jobs")
