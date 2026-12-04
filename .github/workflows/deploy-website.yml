@@ -137,21 +137,29 @@ jobs:
       - name: Tell search engines about new job pages (IndexNow)
         continue-on-error: true
         run: python build/job_pages.py --indexnow
-      - uses: actions/cache/restore@v4
-        with:
-          path: build/.google_indexing_state.json
-          key: google-indexing-${{ github.run_id }}
-          restore-keys: google-indexing-
+      # The Indexing API state lives on the branch "bot-state", not in the Actions cache: about half the cache
+      # saves failed ("Unable to reserve cache"), so jobs already sent were sent again and new ones waited.
+      - name: Indexing API state from the "bot-state" branch
+        run: |
+          git fetch -q --depth 1 origin bot-state \
+            && git show FETCH_HEAD:google_indexing_state.json > build/.google_indexing_state.json \
+            || echo "No saved state yet: starting fresh"
       - name: Tell Google about new and closed job pages (Indexing API)
         continue-on-error: true
         env:
           GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}   # service account JSON, owner of stellenly.com
         run: python build/google_indexing.py
-      - uses: actions/cache/save@v4
+      - name: Save the Indexing API state to the "bot-state" branch
         if: always() && hashFiles('build/.google_indexing_state.json') != ''
-        with:
-          path: build/.google_indexing_state.json
-          key: google-indexing-${{ github.run_id }}
+        env:
+          GIT_AUTHOR_NAME: site-bot
+          GIT_AUTHOR_EMAIL: site-bot@users.noreply.github.com
+          GIT_COMMITTER_NAME: site-bot
+          GIT_COMMITTER_EMAIL: site-bot@users.noreply.github.com
+        run: |   # one commit holding only the state file, force-pushed: the branch never grows
+          blob=$(git hash-object -w build/.google_indexing_state.json)
+          tree=$(printf '100644 blob %s\tgoogle_indexing_state.json\n' "$blob" | git mktree)
+          git push -q -f origin "$(git commit-tree "$tree" -m "Google Indexing API state")":refs/heads/bot-state
       - uses: actions/cache/restore@v4
         with:
           path: build/.telegram_state.json
