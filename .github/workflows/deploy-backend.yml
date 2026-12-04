@@ -3,15 +3,16 @@ name: Deploy backend
 # WHAT: puts the Supabase side live, in this order:
 #   1. database: applies new files in supabase/migrations/ (already-applied ones are skipped, tracked in
 #      supabase_migrations.schema_migrations, so existing data is untouched)
-#   2. functions: deploys supabase/functions/* (the RSS feed for searches, the Skill check AI report).
-#      Runs after step 1, because functions may call database functions that a new migration adds.
+#   2. functions: deploys supabase/functions/* (the RSS feed for searches, the Skill check AI report, the Telegram
+#      bot for personal job alerts, whose webhook it also sets). Runs after step 1, because functions may call
+#      database functions that a new migration adds.
 #
 # WHEN (no other workflow calls this one):
 #   - a push to main that changes supabase/migrations/, supabase/functions/ or prompts.md
 #   - the "Run workflow" button
 # AFTER IT: "Job insights" (new columns may need filling) and "Deploy website" start by themselves.
 #
-# Secrets: SUPABASE_ACCESS_TOKEN, SUPABASE_DB_PASSWORD, SUPABASE_PROJECT_ID, LLM_API_KEY.
+# Secrets: SUPABASE_ACCESS_TOKEN, SUPABASE_DB_PASSWORD, SUPABASE_PROJECT_ID, LLM_API_KEY, TELEGRAM_BOT_TOKEN.
 on:
   push:
     branches: [main]
@@ -62,6 +63,24 @@ jobs:
           python3 ingest/prompts.py supabase/functions/skill-report/prompts.json   # its prompt, from prompts.md
           supabase secrets set LLM_API_KEY="$LLM_API_KEY" --project-ref "$SUPABASE_PROJECT_ID"
           supabase functions deploy skill-report --no-verify-jwt --project-ref "$SUPABASE_PROJECT_ID"
+      - name: Deploy Telegram bot (personal job alerts) and point its webhook here
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          supabase secrets set TELEGRAM_BOT_TOKEN="$TELEGRAM_BOT_TOKEN" --project-ref "$SUPABASE_PROJECT_ID"
+          supabase functions deploy telegram-bot --no-verify-jwt --project-ref "$SUPABASE_PROJECT_ID"
+          api="https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN"
+          # The function accepts only updates carrying this secret: the first 32 hex characters of sha256(token).
+          secret=$(printf %s "$TELEGRAM_BOT_TOKEN" | sha256sum | cut -c1-32)
+          curl -sf "$api/setWebhook" -H "Content-Type: application/json" -d "{\"url\": \"https://$SUPABASE_PROJECT_ID.supabase.co/functions/v1/telegram-bot\", \"secret_token\": \"$secret\", \"allowed_updates\": [\"message\", \"callback_query\"]}" > /dev/null
+          curl -sf "$api/setMyCommands" -H "Content-Type: application/json" -d '{"commands": [
+            {"command": "settings", "description": "Change your search and how often I write"},
+            {"command": "latest", "description": "The newest jobs for your search"},
+            {"command": "pause", "description": "Take a break from alerts"},
+            {"command": "resume", "description": "Get alerts again"},
+            {"command": "stop", "description": "Stop and delete your search"},
+            {"command": "help", "description": "How this bot works"}]}' > /dev/null
+          curl -sf "$api/getWebhookInfo" | python3 -c "import json,sys; w=json.load(sys.stdin)['result']; print('Webhook:', w.get('url'), '| pending:', w.get('pending_update_count'), '| last error:', w.get('last_error_message'))"
       - name: Smoke test
         run: |
           sleep 5

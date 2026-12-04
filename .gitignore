@@ -19,8 +19,7 @@ ingest/.cache/
 web/dev-insights.json
 web/_*.html
 
-# Telegram bot state (kept in the Actions cache)
-build/.telegram_state.json
+# Bot state (kept in the Actions cache)
 build/.discord_state.json
 build/.job_pages_cache.json
 build/.google_indexing_state.json

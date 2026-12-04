@@ -125,6 +125,9 @@ h1, h2, h3 { line-height: 1.25; }
 .tag[aria-pressed="true"] .n { color: inherit; opacity: .8; }
 .side-note { font-size: 0.9rem; }
 .side-note p { margin: 4px 0 0; }
+.btn.tg-alert { width: 100%; justify-content: center; background: #229ed9; border-color: #229ed9; color: #fff; font-weight: 600; }
+.btn.tg-alert:hover { background: #1b8bc0; }
+.btn.tg-alert:disabled { opacity: .7; cursor: wait; }
 
 /* Tabs / toolbar */
 .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); }
