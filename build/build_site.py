@@ -752,14 +752,17 @@ def write_home_faq(jobs: list[dict], stats: dict, cities: list[tuple[str, int, s
         ("Which German cities have the most English-speaking jobs?",
          f'{city_links}. <a href="jobs/index.html">All states and cities</a>.'),
         ("Is Stellenly free? Do I need an account?",
-         "It's free, and there is no sign-up: we store no personal data and set no cookies. Saved jobs stay in your "
+         "It's free, and there is no sign-up: we store no personal data (only if you turn on Telegram alerts: your chat "
+         "number and your search) and set no cookies. Saved jobs stay in your "
          "browser. You apply directly on the employer's site."),
         ("Where do the jobs come from, and how fresh are they?",
          "From company career pages and public job APIs, updated every 6 hours. Jobs that disappear from their source "
          "are removed automatically, and visitors can report a closed job with 🚩."),
         ("Can I get new jobs sent to me?",
-         'Yes, without an email address: follow our <a href="https://t.me/StellenlyJobs" rel="noopener">Telegram channel</a> '
-         'for new jobs every day, or join the community on <a href="https://discord.gg/wMqjvq6dw" rel="noopener">Discord</a>.'),
+         'Yes, without an email address: search for the jobs you want and press <b>Get these jobs on Telegram</b>. '
+         'Our Telegram bot then sends you only new jobs that match your search, once a day, once a week or as they '
+         'arrive, with a short description and an Apply link. You can change the search or stop it in the chat. '
+         'Or join the community on <a href="https://discord.gg/wMqjvq6dw" rel="noopener">Discord</a>.'),
     ]
     home = WEB / "index.html"
     text = home.read_text(encoding="utf-8")

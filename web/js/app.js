@@ -1483,6 +1483,25 @@
       location.href = location.pathname;
     });
 
+    // "Get these jobs on Telegram": the bot (supabase/functions/telegram-bot) saves this search for a few minutes
+    // and returns a t.me link that hands it over when the visitor presses Start.
+    $("#tg-alert").addEventListener("click", async (e) => {
+      const b = e.currentTarget, label = b.textContent;
+      if (DEMO) return;
+      track("telegram-alert");
+      b.disabled = true; b.textContent = "Opening Telegram…";
+      try {
+        const r = await fetch(`${C.SUPABASE_URL.replace(/\/$/, "")}/functions/v1/telegram-bot?link`, {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query: filtersToQuery(readFilters()).toString() }),
+        });
+        const { url } = await r.json();
+        if (!url) throw new Error("no link");
+        location.href = url;
+      } catch { alert("Sorry, that didn't work. Please try again in a moment."); }
+      finally { b.disabled = false; b.textContent = label; }
+    });
+
     $("#hired-yes").addEventListener("click", async () => {
       track("hired");
       store.set("hired", true);
