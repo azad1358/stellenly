@@ -1092,6 +1092,11 @@
    "board": "higgsfieldai",
    "company": "Higgsfield"
   },
+  "hightouchinc": {
+   "ats": "ashby",
+   "board": "hightouch-inc",
+   "company": "Hightouch Inc"
+  },
   "hilobyaktiia": {
    "ats": "workable",
    "board": "hilobyaktiia",
@@ -3007,7 +3012,7 @@
   "darkmatterggmbh": "2026-11-06",
   "databricks": "2026-11-26",
   "datacept": "2026-11-05",
-  "datadog": "2026-11-05",
+  "datadog": "2026-12-05",
   "dataiku": "2026-11-29",
   "deepbluerecruitment": "2026-11-12",
   "deepl": "2026-11-18",
@@ -3105,7 +3110,7 @@
   "hacoy": "2026-12-01",
   "handly": "2026-11-30",
   "harnessopenpositionsjobopportunities": "2026-11-16",
-  "haste": "2026-11-05",
+  "haste": "2026-12-05",
   "healthsafetyexpertsgmbh": "2026-11-12",
   "heatenergiesoftwaregmbh": "2026-11-29",
   "heidisystems": "2026-10-28",
@@ -3113,7 +3118,7 @@
   "hemaelectronicgmbh": "2026-11-06",
   "hillsideassetslimited": "2026-11-11",
   "hivebuy": "2026-12-03",
-  "holidu": "2026-11-05",
+  "holidu": "2026-12-05",
   "homecomanagementgmbh": "2026-11-22",
   "hopnug": "2026-10-27",
   "horbachcenterfrankfurt": "2026-11-17",
@@ -3128,7 +3133,7 @@
   "idnow": "2026-11-12",
   "ilertgmbh": "2026-10-27",
   "ilosprojectsgmbhcokg": "2026-11-25",
-  "imagostockpeoplegmbh": "2026-11-05",
+  "imagostockpeoplegmbh": "2026-12-05",
   "inca": "2026-11-03",
   "indiekidzgmbh": "2026-12-01",
   "industrialapplicationsoftwaregmbh": "2026-11-17",
