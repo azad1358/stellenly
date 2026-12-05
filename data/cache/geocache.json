@@ -1063,6 +1063,12 @@
 "lon": -4.0788,
 "state": "GB-WLS"
 },
+"*|location tbc": {
+"cc": "be",
+"lat": 50.6413,
+"lon": 4.5904,
+"state": "BE-WAL"
+},
 "*|london": {
 "cc": "gb",
 "lat": 51.5074,
