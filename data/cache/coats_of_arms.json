@@ -171,6 +171,10 @@
   "file": null,
   "img": null
  },
+ "city:Pforzheim": {
+  "file": "Wappen Pforzheim.svg",
+  "img": "img/coa/city-pforzheim.png"
+ },
  "city:Potsdam": {
   "file": "DEU Potsdam COA.svg",
   "img": "img/coa/city-potsdam.png"
@@ -206,6 +210,10 @@
  "city:Walldorf": {
   "file": "DEU Walldorf (Baden) COA.svg",
   "img": "img/coa/city-walldorf.png"
+ },
+ "city:Werne": {
+  "file": "DEU Werne COA.svg",
+  "img": "img/coa/city-werne.png"
  },
  "city:Weßling": {
   "file": "DEU Weßling COA.svg",
