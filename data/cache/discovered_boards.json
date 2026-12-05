@@ -810,6 +810,11 @@
    "board": "elliptic",
    "company": "Elliptic"
   },
+  "emagine": {
+   "ats": "ashby",
+   "board": "emagine",
+   "company": "Emagine"
+  },
   "emidatgmbh": {
    "ats": "ashby",
    "board": "emidat",
@@ -2127,6 +2132,11 @@
    "board": "rootglobal",
    "company": "Rootglobal"
   },
+  "rubylabs": {
+   "ats": "ashby",
+   "board": "ruby-labs",
+   "company": "Ruby Labs"
+  },
   "rwstrainai": {
    "ats": "lever",
    "board": "rws",
@@ -3062,6 +3072,7 @@
   "excellingventuresgmbh": "2026-11-26",
   "exeonanalytics": "2026-10-27",
   "exmoxgmbh": "2026-10-27",
+  "exotec": "2026-12-05",
   "famedlygmbh": "2026-11-16",
   "fastleappartners": "2026-11-08",
   "fertohealthgmbh": "2026-10-27",
