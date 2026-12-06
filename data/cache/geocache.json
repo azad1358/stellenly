@@ -502,6 +502,12 @@
 "lon": -0.1013,
 "state": "GB-ENG"
 },
+"*|dach": {
+"cc": "ru",
+"lat": 46.763,
+"lon": 142.7439,
+"state": "RU-SAK"
+},
 "*|dale, indiana": {
 "cc": "us",
 "lat": 38.1689,
