@@ -1107,6 +1107,11 @@
    "board": "hilobyaktiia",
    "company": "Hilobyaktiia"
   },
+  "hipeopleofficial": {
+   "ats": "ashby",
+   "board": "hipeople-official",
+   "company": "Hipeople Official"
+  },
   "hirehire": {
    "ats": "ashby",
    "board": "hirehire",
@@ -2773,6 +2778,11 @@
    "board": "whoop",
    "company": "Whoop"
   },
+  "woltglobal2": {
+   "ats": "greenhouse",
+   "board": "woltglobal2",
+   "company": "Woltglobal2"
+  },
   "wongdoody": {
    "ats": "greenhouse",
    "board": "wongdoody",
@@ -2906,7 +2916,7 @@
   "affiliatelandscape": "2026-11-12",
   "agas": "2026-11-19",
   "agencro": "2026-11-20",
-  "agentfgmbh": "2026-11-06",
+  "agentfgmbh": "2026-12-06",
   "agentixlakegmbh": "2026-10-30",
   "agicap": "2026-11-08",
   "agilerobotsse": "2026-11-26",
@@ -2934,7 +2944,7 @@
   "appinio": "2026-11-26",
   "arcintelligencegmbh": "2026-11-22",
   "argoexperts": "2026-11-22",
-  "arksoftwaregmbh": "2026-11-06",
+  "arksoftwaregmbh": "2026-12-06",
   "aroundhome": "2026-12-02",
   "artsciencenodeberlinasn": "2026-11-16",
   "atolls": "2026-10-31",
@@ -2977,7 +2987,7 @@
   "btthealthgmbh": "2026-10-27",
   "buildingradargmbh": "2026-10-27",
   "buyaramen": "2026-10-28",
-  "buyinglabs": "2026-11-05",
+  "buyinglabs": "2026-12-06",
   "c3iot": "2026-11-19",
   "callmai": "2026-11-18",
   "camunda": "2026-11-26",
@@ -3300,7 +3310,7 @@
   "primeforcegroup": "2026-11-17",
   "processgmbh": "2026-11-22",
   "productsup": "2026-11-11",
-  "progynyglobal": "2026-11-06",
+  "progynyglobal": "2026-12-06",
   "prolific": "2026-12-03",
   "promethionindustries": "2026-11-30",
   "prospeumgmbh": "2026-11-22",
@@ -3346,7 +3356,7 @@
   "seqanagmbh": "2026-11-30",
   "seragruppe": "2026-12-04",
   "shopfully": "2026-12-02",
-  "sidekicknetworkgmbhcokg": "2026-11-06",
+  "sidekicknetworkgmbhcokg": "2026-12-06",
   "sidessimplydeliverygmbh": "2026-11-26",
   "sidestream": "2026-11-20",
   "siena": "2026-11-07",
@@ -3454,7 +3464,7 @@
   "wayve": "2026-11-12",
   "weflow": "2026-11-26",
   "wellsterhealthtechgroup": "2026-11-25",
-  "welovexgmbh": "2026-11-03",
+  "welovexgmbh": "2026-12-06",
   "wepush": "2026-11-29",
   "werraenergiegmbh": "2026-10-28",
   "wettercomgmbh": "2026-10-27",
