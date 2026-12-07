@@ -560,6 +560,11 @@
    "board": "cortea",
    "company": "Cortea AI"
   },
+  "cortexreply": {
+   "ats": "recruitee",
+   "board": "cortexreply",
+   "company": "Cortex Reply"
+  },
   "cosuno": {
    "ats": "ashby",
    "board": "cosuno",
@@ -874,6 +879,11 @@
    "ats": "personio",
    "board": "esmc",
    "company": "Esmc"
+  },
+  "espace": {
+   "ats": "lever",
+   "board": "espace",
+   "company": "E-Space"
   },
   "eunetworks": {
    "ats": "greenhouse",
@@ -1315,6 +1325,12 @@
    "ats": "ashby",
    "board": "isembard",
    "company": "Isembard"
+  },
+  "itq": {
+   "ats": "recruitee",
+   "board": "joinitq",
+   "region": "https://joinitq.eu",
+   "company": "ITQ"
   },
   "jellyfish": {
    "ats": "ashby",
@@ -3220,6 +3236,7 @@
   "hurracom": "2026-11-27",
   "hypofriendgmbh": "2026-11-19",
   "hyroxworldgmbh": "2026-11-13",
+  "icbcfrankfurtbranch": "2026-12-07",
   "idnow": "2026-11-12",
   "ilertgmbh": "2026-10-27",
   "ilosprojectsgmbhcokg": "2026-11-25",
@@ -3231,7 +3248,6 @@
   "instagrid": "2026-11-26",
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
-  "itq": "2026-10-27",
   "jawbuddy": "2026-12-02",
   "jetbrains": "2026-11-26",
   "joinmytrip": "2026-11-22",
@@ -3365,7 +3381,7 @@
   "plantacorpgmbh": "2026-11-26",
   "playtomic": "2026-11-16",
   "pokewiggle": "2026-11-22",
-  "polara": "2026-10-29",
+  "polara": "2026-12-07",
   "polarsternexperts": "2026-11-16",
   "pqshield": "2026-11-03",
   "precisionmedicinegroup": "2026-11-27",

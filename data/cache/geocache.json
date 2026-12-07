@@ -36,6 +36,12 @@
 "lon": 7.598,
 "state": "CH-BL"
 },
+"*|aesch lu": {
+"cc": "ch",
+"lat": 47.2571,
+"lon": 8.2407,
+"state": "CH-LU"
+},
 "*|alkmaar": {
 "cc": "nl",
 "lat": 52.6009,
