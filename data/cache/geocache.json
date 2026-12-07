@@ -2008,6 +2008,12 @@
 "lat": 52.0232,
 "lon": 5.5518
 },
+"*|villard-bonnot": {
+"cc": "fr",
+"lat": 45.2385,
+"lon": 5.8882,
+"state": "FR-ARA"
+},
 "*|villejuif": {
 "cc": "fr",
 "lat": 48.7921,

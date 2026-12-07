@@ -107,6 +107,11 @@
    "board": "agile-defense",
    "company": "Agile Defense"
   },
+  "ailylabs": {
+   "ats": "personio",
+   "board": "ailylabs",
+   "company": "Aily Labs"
+  },
   "aim": {
    "ats": "ashby",
    "board": "aim",
@@ -489,6 +494,11 @@
    "ats": "ashby",
    "board": "clipboard",
    "company": "Clipboard"
+  },
+  "cloover": {
+   "ats": "personio",
+   "board": "cloover",
+   "company": "Cloover"
   },
   "cloudfactory": {
    "ats": "workable",
@@ -1006,6 +1016,11 @@
    "board": "geotab",
    "company": "Geotab"
   },
+  "gesisleibnizinstitutfrsozialwissenschaften": {
+   "ats": "personio",
+   "board": "gesis",
+   "company": "GESIS – Leibniz-Institut für Sozialwissenschaften"
+  },
   "getolo": {
    "ats": "workable",
    "board": "getolo",
@@ -1122,6 +1137,11 @@
    "board": "hivemq",
    "company": "HiveMQ GmbH"
   },
+  "holy": {
+   "ats": "personio",
+   "board": "holy",
+   "company": "Holy"
+  },
   "hop": {
    "ats": "lever",
    "board": "hophr",
@@ -1173,10 +1193,20 @@
    "board": "imnoo",
    "company": "Imnoo AG"
   },
+  "implicogmbh": {
+   "ats": "personio",
+   "board": "implico-gmbh",
+   "company": "Implico Gmbh"
+  },
   "impossiblecloud": {
    "ats": "lever",
    "board": "impossiblecloud",
    "company": "Impossiblecloud"
+  },
+  "impower": {
+   "ats": "personio",
+   "board": "impower",
+   "company": "Impower"
   },
   "imtf": {
    "ats": "workable",
@@ -1582,6 +1612,11 @@
    "board": "mendix",
    "company": "Mendix"
   },
+  "menlo79gmbh": {
+   "ats": "personio",
+   "board": "menlo79-gmbh",
+   "company": "Menlo79 Gmbh"
+  },
   "merge": {
    "ats": "ashby",
    "board": "merge",
@@ -1702,6 +1737,11 @@
    "board": "newrelic",
    "company": "newrelic"
   },
+  "nexgenws": {
+   "ats": "personio",
+   "board": "nexgenws",
+   "company": "Nexgenws"
+  },
   "ninjaone": {
    "ats": "greenhouse",
    "board": "ninjaone",
@@ -1793,6 +1833,11 @@
    "board": "onetrust",
    "company": "onetrust"
   },
+  "oniq": {
+   "ats": "personio",
+   "board": "oniq",
+   "company": "Oniq"
+  },
   "ontargetcommunications": {
    "ats": "recruitee",
    "board": "ontarget",
@@ -1827,6 +1872,11 @@
    "ats": "lever",
    "board": "Packmatic",
    "company": "Packmatic"
+  },
+  "pammysdieseogmbh": {
+   "ats": "personio",
+   "board": "dieseo-gmbh",
+   "company": "Pammys™ (dieseo GmbH)"
   },
   "pandektes": {
    "ats": "ashby",
@@ -2026,6 +2076,11 @@
    "board": "qwello.eu",
    "company": "Qwello.eu"
   },
+  "rapiddata": {
+   "ats": "personio",
+   "board": "rapid-data",
+   "company": "Rapid Data"
+  },
   "rebuy": {
    "ats": "recruitee",
    "board": "rebuy",
@@ -2081,6 +2136,11 @@
    "ats": "ashby",
    "board": "Resonance",
    "company": "Resonance"
+  },
+  "revel8": {
+   "ats": "personio",
+   "board": "revel8",
+   "company": "Revel8"
   },
   "rewire": {
    "ats": "recruitee",
@@ -2895,6 +2955,7 @@
  },
  "none": {
   "1komma5": "2026-11-26",
+  "1komma5grad": "2026-12-07",
   "1password": "2026-11-23",
   "1zu100": "2026-11-30",
   "21bitcoin": "2026-11-23",
@@ -2975,7 +3036,8 @@
   "biahubshellocircle": "2026-10-28",
   "bifrostdefence": "2026-10-27",
   "bitpanda": "2026-11-03",
-  "bitwarden": "2026-10-28",
+  "bitwarden": "2026-12-07",
+  "blickfeld": "2026-12-07",
   "bmzbatterysolutionsgmbh": "2026-11-10",
   "boardwisegmbh": "2026-11-28",
   "boominggames": "2026-11-28",
@@ -3092,7 +3154,7 @@
   "finn": "2026-11-27",
   "finodataservicesgmbh": "2026-11-22",
   "finperksgmbh": "2026-11-12",
-  "fireblocks": "2026-11-07",
+  "fireblocks": "2026-12-07",
   "firesprite": "2026-10-28",
   "firstmomentumventures": "2026-12-04",
   "fiskaly": "2026-11-26",
@@ -3221,6 +3283,7 @@
   "medirion": "2026-11-17",
   "meet5gmbh": "2026-11-30",
   "mello": "2026-11-30",
+  "merantixmomentum": "2026-12-07",
   "meridionag": "2026-11-16",
   "microharvest": "2026-11-30",
   "milengogmbh": "2026-11-09",
