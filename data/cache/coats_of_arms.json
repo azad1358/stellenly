@@ -155,6 +155,10 @@
   "file": "DEU Manching COA.svg",
   "img": "img/coa/city-manching.png"
  },
+ "city:Mannheim": {
+  "file": "Wappen Mannheim.svg",
+  "img": "img/coa/city-mannheim.png"
+ },
  "city:Munich": {
   "file": "DEU München COA.svg",
   "img": "img/coa/city-munich.png"
