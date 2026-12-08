@@ -54,12 +54,12 @@
   "visa": 395
  },
  "2026-W50": {
-  "active": 6781,
-  "median_salary": 93425,
-  "new_7d": 1222,
+  "active": 6568,
+  "median_salary": 92600,
+  "new_7d": 1280,
   "no_german_pct": 15,
   "remote_pct": 26,
   "salary_pct": 9,
-  "visa": 407
+  "visa": 392
  }
 }
