@@ -304,6 +304,11 @@
    "board": "axon",
    "company": "Axon"
   },
+  "banyansoftware": {
+   "ats": "greenhouse",
+   "board": "banyansoftware",
+   "company": "Banyansoftware"
+  },
   "basecompute": {
    "ats": "ashby",
    "board": "basecompute",
@@ -1290,6 +1295,11 @@
    "board": "intercom",
    "company": "intercom"
   },
+  "interointegrityservices": {
+   "ats": "recruitee",
+   "board": "interoeumea",
+   "company": "Intero Integrity Services"
+  },
   "interpathadvisory": {
    "ats": "workable",
    "board": "interpath-advisory",
@@ -1969,6 +1979,11 @@
    "board": "phenogyag",
    "company": "Phenogyag"
   },
+  "phlair": {
+   "ats": "ashby",
+   "board": "phlair",
+   "company": "Phlair"
+  },
   "pigment": {
    "ats": "lever",
    "board": "pigment",
@@ -2024,6 +2039,11 @@
    "ats": "ashby",
    "board": "prior-labs",
    "company": "Prior Labs"
+  },
+  "profound": {
+   "ats": "ashby",
+   "board": "Profound",
+   "company": "Profound"
   },
   "prosci": {
    "ats": "workable",
@@ -2399,6 +2419,11 @@
    "ats": "ashby",
    "board": "sosafe",
    "company": "SoSafe"
+  },
+  "soundpeoplebv": {
+   "ats": "recruitee",
+   "board": "soundcareers",
+   "company": "Sound People BV"
   },
   "spaitial": {
    "ats": "ashby",
@@ -2995,8 +3020,9 @@
   "agencro": "2026-11-20",
   "agentfgmbh": "2026-12-06",
   "agentixlakegmbh": "2026-10-30",
-  "agicap": "2026-11-08",
+  "agicap": "2026-12-08",
   "agilerobotsse": "2026-11-26",
+  "aicoustics": "2026-12-08",
   "aifanogmbh": "2026-11-30",
   "aikidosecurity": "2026-10-27",
   "airbnb": "2026-11-13",
@@ -3304,6 +3330,7 @@
   "microharvest": "2026-11-30",
   "milengogmbh": "2026-11-09",
   "milesmobility": "2026-11-26",
+  "millibartechnologies": "2026-12-08",
   "minio": "2026-11-28",
   "mirakl": "2026-11-26",
   "mobileye": "2026-11-26",

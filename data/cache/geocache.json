@@ -2064,6 +2064,12 @@
 "lon": -2.5781,
 "state": "GB-ENG"
 },
+"*|west midlands": {
+"cc": "gb",
+"lat": 52.5054,
+"lon": -1.9647,
+"state": "GB-ENG"
+},
 "*|westminster": {
 "cc": "gb",
 "lat": 51.5004,
@@ -3131,6 +3137,12 @@
 "lat": 52.2642,
 "lon": 13.5361,
 "state": "DE-BB"
+},
+"de|moers": {
+"cc": "de",
+"lat": 51.4513,
+"lon": 6.6284,
+"state": "DE-NW"
 },
 "de|moosburg": {
 "cc": "de",
