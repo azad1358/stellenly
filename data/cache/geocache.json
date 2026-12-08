@@ -335,6 +335,12 @@
 "lat": 51.5888,
 "lon": 4.776
 },
+"*|bridgwater , somerset, royaume-uni": {
+"cc": "gb",
+"lat": 51.1283,
+"lon": -3.0037,
+"state": "GB-ENG"
+},
 "*|brighton": {
 "cc": "gb",
 "lat": 50.8215,
@@ -619,6 +625,7 @@
 "lat": 51.4393,
 "lon": 5.4786
 },
+"*|electronics & rf design engineer, founding engineering team": null,
 "*|emea": {
 "cc": "id",
 "lat": -2.3918,
@@ -1581,6 +1588,7 @@
 "lat": 55.8755,
 "lon": -2.9525
 },
+"*|remote - uki": null,
 "*|remote eu": null,
 "*|remote job": null,
 "*|remote uk": {

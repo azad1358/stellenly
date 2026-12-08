@@ -92,6 +92,11 @@
    "board": "adjoe",
    "company": "adjoe"
   },
+  "adlook": {
+   "ats": "lever",
+   "board": "adlook",
+   "company": "Adlook"
+  },
   "aevainc": {
    "ats": "lever",
    "board": "aeva",
@@ -1051,6 +1056,11 @@
    "board": "gigastorage",
    "company": "GIGA STORAGE"
   },
+  "gigs": {
+   "ats": "ashby",
+   "board": "gigs",
+   "company": "Gigs"
+  },
   "gismart": {
    "ats": "ashby",
    "board": "gismart",
@@ -1197,6 +1207,11 @@
    "ats": "ashby",
    "board": "ideals",
    "company": "Ideals"
+  },
+  "ideasoft": {
+   "ats": "ashby",
+   "board": "ideasoft",
+   "company": "Ideasoft"
   },
   "illumio": {
    "ats": "ashby",
@@ -1703,6 +1718,11 @@
    "board": "munich-electrification",
    "company": "Munich Electrification"
   },
+  "mymoneymatters": {
+   "ats": "ashby",
+   "board": "mymoneymatters",
+   "company": "Mymoneymatters"
+  },
   "natuviongmbh": {
    "ats": "recruitee",
    "board": "natuvion",
@@ -1898,6 +1918,11 @@
    "ats": "lever",
    "board": "Packmatic",
    "company": "Packmatic"
+  },
+  "palloncom": {
+   "ats": "ashby",
+   "board": "pallon.com",
+   "company": "Pallon.com"
   },
   "pammysdieseogmbh": {
    "ats": "personio",
@@ -2163,6 +2188,11 @@
    "board": "reonic",
    "company": "Reonic"
   },
+  "replit": {
+   "ats": "ashby",
+   "board": "replit",
+   "company": "Replit"
+  },
   "residentadvisor": {
    "ats": "workable",
    "board": "resident-advisor",
@@ -2273,6 +2303,12 @@
    "board": "scape",
    "company": "Scape"
   },
+  "scholarshipowl": {
+   "ats": "recruitee",
+   "board": "scholarshipowl",
+   "region": "https://careers.scholarshipowl.com",
+   "company": "ScholarshipOwl"
+  },
   "se3": {
    "ats": "ashby",
    "board": "se3",
@@ -2282,6 +2318,12 @@
    "ats": "workable",
    "board": "searoutes",
    "company": "Searoutes"
+  },
+  "seb": {
+   "ats": "lever",
+   "board": "seb",
+   "region": "eu",
+   "company": "SEB"
   },
   "secfix": {
    "ats": "ashby",
@@ -2713,6 +2755,11 @@
    "board": "up42gmbh",
    "company": "UP42 GmbH"
   },
+  "upguard": {
+   "ats": "ashby",
+   "board": "upguard",
+   "company": "Upguard"
+  },
   "uplane": {
    "ats": "ashby",
    "board": "uplane",
@@ -3028,10 +3075,11 @@
   "airbnb": "2026-11-13",
   "airwallex": "2026-12-04",
   "alago": "2026-11-18",
-  "alaika": "2026-10-30",
+  "alaika": "2026-12-08",
   "alephalpha": "2026-12-03",
   "allunitygmbh": "2026-11-22",
   "alpamihospitalitygmbh": "2026-11-25",
+  "alpas": "2026-12-08",
   "alpineeagle": "2026-10-27",
   "alvaenergie": "2026-11-30",
   "ambio": "2026-11-10",
@@ -3051,6 +3099,7 @@
   "aroundhome": "2026-12-02",
   "artsciencenodeberlinasn": "2026-11-16",
   "atolls": "2026-10-31",
+  "atrya": "2026-12-08",
   "augleticsgmbh": "2026-11-30",
   "auterion": "2026-11-26",
   "auto1group": "2026-12-06",
@@ -3157,6 +3206,7 @@
   "dnl": "2026-11-10",
   "dominospizzadeutschland": "2026-11-30",
   "doopicgmbh": "2026-11-29",
+  "draxongmbh": "2026-12-08",
   "dreamlinesgmbh": "2026-10-27",
   "ease": "2026-11-28",
   "ecopals": "2026-11-30",
@@ -3229,6 +3279,7 @@
   "gitlab": "2026-11-26",
   "glassflow": "2026-11-11",
   "glimmer": "2026-11-30",
+  "globalapptesting": "2026-12-08",
   "globalreportinginitiative": "2026-10-29",
   "glow25byprimalstateperformancegmbh": "2026-11-17",
   "glsnxt": "2026-11-26",
@@ -3322,6 +3373,7 @@
   "marentis": "2026-11-09",
   "marketcloud": "2026-10-27",
   "mediachargegmbh": "2026-10-27",
+  "medicoda": "2026-12-08",
   "medirion": "2026-11-17",
   "meet5gmbh": "2026-11-30",
   "mello": "2026-11-30",
