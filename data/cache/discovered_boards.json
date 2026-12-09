@@ -880,6 +880,12 @@
    "board": "engelhart",
    "company": "engelhart"
   },
+  "ennovationhub": {
+   "ats": "recruitee",
+   "board": "ennovationhub",
+   "region": "https://ennovationhub.com",
+   "company": "EnnovationHUB"
+  },
   "envipco": {
    "ats": "recruitee",
    "board": "envipco",
@@ -1662,6 +1668,11 @@
    "ats": "personio",
    "board": "menlo79-gmbh",
    "company": "Menlo79 Gmbh"
+  },
+  "mercura": {
+   "ats": "ashby",
+   "board": "mercura",
+   "company": "Mercura"
   },
   "merge": {
    "ats": "ashby",
@@ -3240,6 +3251,7 @@
   "efarm": "2026-11-18",
   "elevasearch": "2026-11-29",
   "elevenlabs": "2026-11-26",
+  "elvera": "2026-12-09",
   "emailmarketingagentur": "2026-11-01",
   "emilgroupgmbh": "2026-11-22",
   "emnify": "2026-12-09",
@@ -3247,7 +3259,6 @@
   "enaovisiongmbh": "2026-12-09",
   "encoordgmbh": "2026-11-06",
   "engcmbluenergyag": "2026-10-27",
-  "ennovationhub": "2026-10-27",
   "enpal": "2026-11-26",
   "enshiftag": "2026-11-30",
   "entityxgmbh": "2026-11-22",
