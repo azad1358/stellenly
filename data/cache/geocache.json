@@ -17,6 +17,12 @@
 "lon": -2.0928,
 "state": "GB-SCT"
 },
+"*|aberdeen, aberdeen, verenigd koninkrijk": {
+"cc": "gb",
+"lat": 57.1426,
+"lon": -2.0976,
+"state": "GB-SCT"
+},
 "*|abingdon": {
 "cc": "gb",
 "lat": 51.6715,
@@ -297,6 +303,12 @@
 "lat": 53.7493,
 "lon": -2.4841,
 "state": "GB-ENG"
+},
+"*|bleiswijk": {
+"cc": "nl",
+"lat": 52.011,
+"lon": 4.5311,
+"state": "NL-ZH"
 },
 "*|bordeaux": {
 "cc": "fr",
@@ -2043,6 +2055,12 @@
 "cc": "fr",
 "lat": 50.6193,
 "lon": 3.1314
+},
+"*|villigen": {
+"cc": "ch",
+"lat": 47.5263,
+"lon": 8.2147,
+"state": "CH-AG"
 },
 "*|waardenburg, gelderland": {
 "cc": "nl",
