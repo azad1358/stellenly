@@ -1238,6 +1238,12 @@
 "lat": 51.2748,
 "lon": 0.5232
 },
+"*|malvern": {
+"cc": "gb",
+"lat": 52.116,
+"lon": -2.3259,
+"state": "GB-ENG"
+},
 "*|manchester": {
 "cc": "gb",
 "lat": 53.4425,
