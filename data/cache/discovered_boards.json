@@ -1980,6 +1980,11 @@
    "board": "peec",
    "company": "Peec AI"
   },
+  "pendo": {
+   "ats": "greenhouse",
+   "board": "pendo",
+   "company": "pendo"
+  },
   "pennylanede": {
    "ats": "ashby",
    "board": "pennylane-de",
@@ -2746,6 +2751,11 @@
    "board": "trustedshops",
    "company": "Trusted Shops SE (DE)"
   },
+  "tsmg": {
+   "ats": "lever",
+   "board": "tsmg",
+   "company": "Tsmg"
+  },
   "turbalabs": {
    "ats": "personio",
    "board": "turbalabs",
@@ -3103,6 +3113,7 @@
   "aicoustics": "2026-12-08",
   "aifanogmbh": "2026-11-30",
   "aikidosecurity": "2026-10-27",
+  "aiptotechbio": "2026-12-10",
   "airbnb": "2026-11-13",
   "airup": "2026-12-09",
   "airwallex": "2026-12-04",
@@ -3255,7 +3266,7 @@
   "emailmarketingagentur": "2026-11-01",
   "emilgroupgmbh": "2026-11-22",
   "emnify": "2026-12-09",
-  "emplyfy": "2026-11-10",
+  "emplyfy": "2026-12-10",
   "enaovisiongmbh": "2026-12-09",
   "encoordgmbh": "2026-11-06",
   "engcmbluenergyag": "2026-10-27",
@@ -3481,7 +3492,7 @@
   "pajughaftungsbeschrnkt": "2026-10-27",
   "palantir": "2026-10-28",
   "pamonogmbh": "2026-11-03",
-  "parloa": "2026-11-10",
+  "parloa": "2026-12-10",
   "particula": "2026-12-04",
   "pathwaysolutionsgmbh": "2026-12-04",
   "payflows": "2026-10-27",

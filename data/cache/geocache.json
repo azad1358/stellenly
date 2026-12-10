@@ -784,6 +784,12 @@
 "lat": 55.8612,
 "lon": -4.2502
 },
+"*|glassgow": {
+"cc": "us",
+"lat": 35.053,
+"lon": -78.9377,
+"state": "US-NC"
+},
 "*|gloucestershire": {
 "cc": "gb",
 "lat": 51.7644,
@@ -2296,6 +2302,24 @@
 "lon": 9.0814,
 "state": "DE-BY"
 },
+"de|any city": {
+"cc": "de",
+"lat": 53.085,
+"lon": 8.8484,
+"state": "DE-HB"
+},
+"de|arnsberg": {
+"cc": "de",
+"lat": 51.423,
+"lon": 8.0449,
+"state": "DE-NW"
+},
+"de|aschaffenburg": {
+"cc": "de",
+"lat": 49.9707,
+"lon": 9.1385,
+"state": "DE-BY"
+},
 "de|aschheim": {
 "cc": "de",
 "lat": 48.1713,
@@ -2319,11 +2343,29 @@
 "lon": 9.6768,
 "state": "DE-HE"
 },
+"de|bad kreuznach": {
+"cc": "de",
+"lat": 49.8153,
+"lon": 7.9125,
+"state": "DE-RP"
+},
+"de|bad neustadt": {
+"cc": "de",
+"lat": 50.3226,
+"lon": 10.2165,
+"state": "DE-BY"
+},
 "de|bad oldesloe": {
 "cc": "de",
 "lat": 53.8097,
 "lon": 10.3734,
 "state": "DE-SH"
+},
+"de|bad salzuflen": {
+"cc": "de",
+"lat": 52.0837,
+"lon": 8.7462,
+"state": "DE-NW"
 },
 "de|bad salzungen": {
 "cc": "de",
@@ -2336,6 +2378,12 @@
 "lat": 48.7575,
 "lon": 8.2437,
 "state": "DE-BW"
+},
+"de|bamberg": {
+"cc": "de",
+"lat": 49.8916,
+"lon": 10.8868,
+"state": "DE-BY"
 },
 "de|barleben": {
 "cc": "de",
@@ -2462,6 +2510,12 @@
 "lon": 8.124,
 "state": "DE-BW"
 },
+"de|celle": {
+"cc": "de",
+"lat": 52.6241,
+"lon": 10.0811,
+"state": "DE-NI"
+},
 "de|charlottenburg": {
 "cc": "de",
 "lat": 52.5157,
@@ -2503,6 +2557,24 @@
 "lat": 51.5256,
 "lon": 12.3429,
 "state": "DE-SN"
+},
+"de|delmenhorst": {
+"cc": "de",
+"lat": 53.0481,
+"lon": 8.6286,
+"state": "DE-NI"
+},
+"de|dessau-roßlau": {
+"cc": "de",
+"lat": 51.8621,
+"lon": 12.2405,
+"state": "DE-ST"
+},
+"de|detmold": {
+"cc": "de",
+"lat": 51.9363,
+"lon": 8.8792,
+"state": "DE-NW"
 },
 "de|deu": {
 "cc": "de",
@@ -2563,6 +2635,12 @@
 "lon": 12.2282,
 "state": "DE-MV"
 },
+"de|düren": {
+"cc": "de",
+"lat": 50.8032,
+"lon": 6.4821,
+"state": "DE-NW"
+},
 "de|düsseldorf": {
 "cc": "de",
 "lat": 51.2254,
@@ -2580,6 +2658,12 @@
 "lat": 48.4445,
 "lon": 10.0667,
 "state": "DE-BY"
+},
+"de|elmshorn": {
+"cc": "de",
+"lat": 53.7532,
+"lon": 9.6525,
+"state": "DE-SH"
 },
 "de|emden": {
 "cc": "de",
@@ -2671,6 +2755,12 @@
 "lon": 13.7074,
 "state": "DE-BB"
 },
+"de|flensburg": {
+"cc": "de",
+"lat": 54.7833,
+"lon": 9.4333,
+"state": "DE-SH"
+},
 "de|flexible": {
 "cc": "de",
 "lat": 51.6517,
@@ -2724,6 +2814,12 @@
 "lat": 50.3261,
 "lon": 12.0004,
 "state": "DE-BY"
+},
+"de|gelsenkirchen": {
+"cc": "de",
+"lat": 51.511,
+"lon": 7.096,
+"state": "DE-NW"
 },
 "de|gera": {
 "cc": "de",
@@ -2779,6 +2875,12 @@
 "lon": 11.8163,
 "state": "DE-BY"
 },
+"de|greifswald": {
+"cc": "de",
+"lat": 54.0958,
+"lon": 13.3815,
+"state": "DE-MV"
+},
 "de|großenkneten": {
 "cc": "de",
 "lat": 52.9442,
@@ -2797,6 +2899,18 @@
 "lon": 9.6541,
 "state": "DE-BW"
 },
+"de|görlitz": {
+"cc": "de",
+"lat": 51.1563,
+"lon": 14.991,
+"state": "DE-SN"
+},
+"de|hagen": {
+"cc": "de",
+"lat": 51.3583,
+"lon": 7.4733,
+"state": "DE-NW"
+},
 "de|hallbergmoos": {
 "cc": "de",
 "lat": 48.3182,
@@ -2814,6 +2928,12 @@
 "lat": 53.5502,
 "lon": 10.0013,
 "state": "DE-HH"
+},
+"de|hamm": {
+"cc": "de",
+"lat": 51.6813,
+"lon": 7.8191,
+"state": "DE-NW"
 },
 "de|hanover": {
 "cc": "de",
@@ -2857,6 +2977,12 @@
 "lon": 8.6711,
 "state": "DE-NW"
 },
+"de|herne": {
+"cc": "de",
+"lat": 51.538,
+"lon": 7.22,
+"state": "DE-NW"
+},
 "de|hildesheim": {
 "cc": "de",
 "lat": 52.1527,
@@ -2868,6 +2994,12 @@
 "lat": 50.0277,
 "lon": 8.3587,
 "state": "DE-HE"
+},
+"de|hof": {
+"cc": "de",
+"lat": 50.3188,
+"lon": 11.9163,
+"state": "DE-BY"
 },
 "de|holzkirchen": {
 "cc": "de",
@@ -2916,6 +3048,12 @@
 "cc": "de",
 "lat": 50.8807,
 "lon": 6.8766,
+"state": "DE-NW"
+},
+"de|ibbenbüren": {
+"cc": "de",
+"lat": 52.2775,
+"lon": 7.7151,
 "state": "DE-NW"
 },
 "de|immenhausen": {
@@ -2983,6 +3121,12 @@
 "lat": 52.4769,
 "lon": 12.8444,
 "state": "DE-BB"
+},
+"de|kiel": {
+"cc": "de",
+"lat": 54.3227,
+"lon": 10.1356,
+"state": "DE-SH"
 },
 "de|kissing": {
 "cc": "de",
@@ -3080,6 +3224,18 @@
 "lon": 8.6667,
 "state": "DE-HE"
 },
+"de|langenfeld": {
+"cc": "de",
+"lat": 51.1009,
+"lon": 6.9459,
+"state": "DE-NW"
+},
+"de|langenhagen": {
+"cc": "de",
+"lat": 52.4431,
+"lon": 9.739,
+"state": "DE-NI"
+},
 "de|lauter": {
 "cc": "de",
 "lat": 49.9723,
@@ -3104,6 +3260,12 @@
 "lon": 9.015,
 "state": "DE-BW"
 },
+"de|lingen": {
+"cc": "de",
+"lat": 52.5225,
+"lon": 7.3166,
+"state": "DE-NI"
+},
 "de|lohr am main": {
 "cc": "de",
 "lat": 49.9961,
@@ -3121,6 +3283,24 @@
 "lat": 52.3016,
 "lon": 13.261,
 "state": "DE-BB"
+},
+"de|lübeck": {
+"cc": "de",
+"lat": 53.8664,
+"lon": 10.6847,
+"state": "DE-SH"
+},
+"de|lüneburg": {
+"cc": "de",
+"lat": 53.2487,
+"lon": 10.4079,
+"state": "DE-NI"
+},
+"de|lünen": {
+"cc": "de",
+"lat": 51.6142,
+"lon": 7.5228,
+"state": "DE-NW"
 },
 "de|magdeburg": {
 "cc": "de",
@@ -3147,6 +3327,18 @@
 "state": "DE-BW"
 },
 "de|mapbox germany": null,
+"de|marburg": {
+"cc": "de",
+"lat": 50.809,
+"lon": 8.7705,
+"state": "DE-HE"
+},
+"de|marl": {
+"cc": "de",
+"lat": 51.6486,
+"lon": 7.0829,
+"state": "DE-NW"
+},
 "de|meßkirch": {
 "cc": "de",
 "lat": 47.994,
@@ -3230,6 +3422,12 @@
 "lat": 51.079,
 "lon": 11.246,
 "state": "DE-TH"
+},
+"de|neumünster": {
+"cc": "de",
+"lat": 54.0703,
+"lon": 9.9884,
+"state": "DE-SH"
 },
 "de|neuss": {
 "cc": "de",
@@ -3321,6 +3519,12 @@
 "lon": 11.7874,
 "state": "DE-BY"
 },
+"de|passau": {
+"cc": "de",
+"lat": 48.5748,
+"lon": 13.461,
+"state": "DE-BY"
+},
 "de|penzberg": {
 "cc": "de",
 "lat": 47.7519,
@@ -3381,6 +3585,18 @@
 "lon": 8.4499,
 "state": "DE-HE"
 },
+"de|ravensburg": {
+"cc": "de",
+"lat": 47.7811,
+"lon": 9.6125,
+"state": "DE-BW"
+},
+"de|recklinghausen": {
+"cc": "de",
+"lat": 51.6144,
+"lon": 7.1979,
+"state": "DE-NW"
+},
 "de|regensburg": {
 "cc": "de",
 "lat": 49.0195,
@@ -3399,6 +3615,12 @@
 "lon": 9.2114,
 "state": "DE-BW"
 },
+"de|rheda-wiedenbrück": {
+"cc": "de",
+"lat": 51.8428,
+"lon": 8.2986,
+"state": "DE-NW"
+},
 "de|rhein-neckar-kreis": {
 "cc": "de",
 "lat": 49.3685,
@@ -3409,6 +3631,12 @@
 "cc": "de",
 "lat": 51.5459,
 "lon": 6.6014,
+"state": "DE-NW"
+},
+"de|rheine": {
+"cc": "de",
+"lat": 52.2798,
+"lon": 7.4374,
 "state": "DE-NW"
 },
 "de|rheinhausen": {
@@ -3423,6 +3651,12 @@
 "lon": 13.5797,
 "state": "DE-BE"
 },
+"de|rosenheim": {
+"cc": "de",
+"lat": 47.8558,
+"lon": 12.1273,
+"state": "DE-BY"
+},
 "de|rostock": {
 "cc": "de",
 "lat": 54.0887,
@@ -3434,6 +3668,18 @@
 "lat": 52.4147,
 "lon": 13.4986,
 "state": "DE-BE"
+},
+"de|saarbrücken": {
+"cc": "de",
+"lat": 49.2344,
+"lon": 6.9964,
+"state": "DE-SL"
+},
+"de|sachsen bei ansbach": {
+"cc": "de",
+"lat": 49.2878,
+"lon": 10.66,
+"state": "DE-BY"
 },
 "de|salzgitter": {
 "cc": "de",
@@ -3457,6 +3703,12 @@
 "cc": "de",
 "lat": 48.1683,
 "lon": 11.5699,
+"state": "DE-BY"
+},
+"de|schweinfurt": {
+"cc": "de",
+"lat": 50.0451,
+"lon": 10.2341,
 "state": "DE-BY"
 },
 "de|schwieberdingen": {
@@ -3495,6 +3747,12 @@
 "lon": 9.0035,
 "state": "DE-BW"
 },
+"de|singen": {
+"cc": "de",
+"lat": 47.7618,
+"lon": 8.8349,
+"state": "DE-BW"
+},
 "de|solingen": {
 "cc": "de",
 "lat": 51.1722,
@@ -3506,6 +3764,24 @@
 "lat": 48.122,
 "lon": 9.0775,
 "state": "DE-BW"
+},
+"de|stolberg": {
+"cc": "de",
+"lat": 50.7703,
+"lon": 6.2296,
+"state": "DE-NW"
+},
+"de|stralsund": {
+"cc": "de",
+"lat": 54.3096,
+"lon": 13.0821,
+"state": "DE-MV"
+},
+"de|straubing": {
+"cc": "de",
+"lat": 48.8839,
+"lon": 12.5956,
+"state": "DE-BY"
 },
 "de|stuttgart": {
 "cc": "de",
@@ -3519,11 +3795,23 @@
 "lon": 11.5433,
 "state": "DE-ST"
 },
+"de|trier": {
+"cc": "de",
+"lat": 49.7596,
+"lon": 6.6442,
+"state": "DE-RP"
+},
 "de|trierweiler": {
 "cc": "de",
 "lat": 49.761,
 "lon": 6.5545,
 "state": "DE-RP"
+},
+"de|tübingen": {
+"cc": "de",
+"lat": 48.5203,
+"lon": 9.0536,
+"state": "DE-BW"
 },
 "de|u.s.a": {
 "cc": "de",
@@ -3555,6 +3843,12 @@
 "lon": 9.1808,
 "state": "DE-NI"
 },
+"de|villingen-schwenningen": {
+"cc": "de",
+"lat": 48.0632,
+"lon": 8.493,
+"state": "DE-BW"
+},
 "de|waldkirch": {
 "cc": "de",
 "lat": 48.0939,
@@ -3566,6 +3860,12 @@
 "lat": 49.3033,
 "lon": 8.6432,
 "state": "DE-BW"
+},
+"de|weiden": {
+"cc": "de",
+"lat": 49.8068,
+"lon": 7.3007,
+"state": "DE-RP"
 },
 "de|weimar": {
 "cc": "de",
@@ -3589,6 +3889,12 @@
 "cc": "de",
 "lat": 51.6627,
 "lon": 7.6355,
+"state": "DE-NW"
+},
+"de|wesel": {
+"cc": "de",
+"lat": 51.6577,
+"lon": 6.6171,
 "state": "DE-NW"
 },
 "de|wetzlar": {
@@ -3615,6 +3921,12 @@
 "lon": 8.1063,
 "state": "DE-NI"
 },
+"de|willich": {
+"cc": "de",
+"lat": 51.2641,
+"lon": 6.5447,
+"state": "DE-NW"
+},
 "de|windeck": {
 "cc": "de",
 "lat": 50.7977,
@@ -3639,10 +3951,22 @@
 "lon": 9.1969,
 "state": "DE-HE"
 },
+"de|wolfsburg": {
+"cc": "de",
+"lat": 52.4206,
+"lon": 10.7862,
+"state": "DE-NI"
+},
 "de|würzburg": {
 "cc": "de",
 "lat": 49.778,
 "lon": 9.9435,
 "state": "DE-BY"
+},
+"de|zwickau": {
+"cc": "de",
+"lat": 50.7185,
+"lon": 12.4939,
+"state": "DE-SN"
 }
 }
