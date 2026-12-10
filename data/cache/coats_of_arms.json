@@ -3,6 +3,14 @@
   "file": "DEU Aachen COA.svg",
   "img": "img/coa/city-aachen.png"
  },
+ "city:Aalen": {
+  "file": "DEU Aalen COA.svg",
+  "img": "img/coa/city-aalen.png"
+ },
+ "city:Any city": {
+  "file": null,
+  "img": null
+ },
  "city:Augsburg": {
   "file": "DEU Augsburg COA 1811.svg",
   "img": "img/coa/city-augsburg.png"
@@ -10,6 +18,14 @@
  "city:Bad Hersfeld": {
   "file": "DEU Bad Hersfeld COA.svg",
   "img": "img/coa/city-bad-hersfeld.png"
+ },
+ "city:Bamberg": {
+  "file": "DEU Bamberg COA.svg",
+  "img": "img/coa/city-bamberg.png"
+ },
+ "city:Bayreuth": {
+  "file": "Wappen von Bayreuth.svg",
+  "img": "img/coa/city-bayreuth.png"
  },
  "city:Berlin": {
   "file": "DEU Berlin COA.svg",
@@ -91,6 +107,10 @@
   "file": "DEU Garching bei München COA.svg",
   "img": "img/coa/city-garching.png"
  },
+ "city:Gera": {
+  "file": "Wappen Gera.svg",
+  "img": "img/coa/city-gera.png"
+ },
  "city:Gerlingen": {
   "file": "DEU Gerlingen COA.svg",
   "img": "img/coa/city-gerlingen.png"
@@ -123,6 +143,14 @@
   "file": "Stadtwappen Helmstedt.png",
   "img": "img/coa/city-helmstedt.png"
  },
+ "city:Ingolstadt": {
+  "file": "DEU Ingolstadt COA.svg",
+  "img": "img/coa/city-ingolstadt.png"
+ },
+ "city:Kaiserslautern": {
+  "file": "Kaiserslautern-Stadtwappen.svg",
+  "img": "img/coa/city-kaiserslautern.png"
+ },
  "city:Karlsruhe": {
   "file": "DEU Karlsruhe COA.svg",
   "img": "img/coa/city-karlsruhe.png"
@@ -135,9 +163,17 @@
   "file": "Wappen Ketzin-Havel.png",
   "img": "img/coa/city-ketzin.png"
  },
+ "city:Koblenz": {
+  "file": "DEU Koblenz COA.svg",
+  "img": "img/coa/city-koblenz.png"
+ },
  "city:Korntal-Münchingen": {
   "file": "DEU Korntal-Münchingen COA.svg",
   "img": "img/coa/city-korntal-muenchingen.png"
+ },
+ "city:Landshut": {
+  "file": "DEU Landshut COA.svg",
+  "img": "img/coa/city-landshut.png"
  },
  "city:Leipzig": {
   "file": "Coat of arms of Leipzig.svg",
@@ -151,6 +187,14 @@
   "file": "DEU Ludwigsburg COA.svg",
   "img": "img/coa/city-ludwigsburg.png"
  },
+ "city:Magdeburg": {
+  "file": "Wappen Magdeburg.svg",
+  "img": "img/coa/city-magdeburg.png"
+ },
+ "city:Mainz": {
+  "file": "Coat of arms of Mainz-2008 new.svg",
+  "img": "img/coa/city-mainz.png"
+ },
  "city:Manching": {
   "file": "DEU Manching COA.svg",
   "img": "img/coa/city-manching.png"
@@ -158,6 +202,10 @@
  "city:Mannheim": {
   "file": "Wappen Mannheim.svg",
   "img": "img/coa/city-mannheim.png"
+ },
+ "city:Marburg": {
+  "file": "DEU Marburg COA.svg",
+  "img": "img/coa/city-marburg.png"
  },
  "city:Munich": {
   "file": "DEU München COA.svg",
@@ -174,6 +222,10 @@
  "city:Parsdorf": {
   "file": null,
   "img": null
+ },
+ "city:Passau": {
+  "file": "Wappen Passau.svg",
+  "img": "img/coa/city-passau.png"
  },
  "city:Pforzheim": {
   "file": "Wappen Pforzheim.svg",
@@ -207,6 +259,14 @@
   "file": "DEU Stuttgart COA.svg",
   "img": "img/coa/city-stuttgart.png"
  },
+ "city:Trier": {
+  "file": "DEU Trier COA.svg",
+  "img": "img/coa/city-trier.png"
+ },
+ "city:Ulm": {
+  "file": "DEU Ulm COA.svg",
+  "img": "img/coa/city-ulm.png"
+ },
  "city:Verden": {
   "file": "DEU Verden (Aller) COA.svg",
   "img": "img/coa/city-verden.png"
@@ -230,6 +290,10 @@
  "city:Winsen": {
   "file": "DEU Winsen (Luhe) COA.svg",
   "img": "img/coa/city-winsen.png"
+ },
+ "city:Würzburg": {
+  "file": "DEU Würzburg COA.svg",
+  "img": "img/coa/city-wuerzburg.png"
  },
  "state:DE-BB": {
   "file": "DEU Brandenburg COA.svg",
