@@ -12300,6 +12300,7 @@
 },
 "1f2a4151342c1d6901a9":{
 "h":"9519d40f1740",
+"salary":null,
 "visa":false,
 "reloc":false
 },
@@ -69105,8 +69106,8 @@
 "h":"acbdce10f679",
 "german":"not_mentioned",
 "salary":[
-200000,
-200000
+20000,
+20000
 ],
 "visa":false,
 "reloc":false
