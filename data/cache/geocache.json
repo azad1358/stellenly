@@ -2096,6 +2096,12 @@
 "lon": 5.0421,
 "state": "NL-NH"
 },
+"*|weil am rhein": {
+"cc": "de",
+"lat": 47.5933,
+"lon": 7.6116,
+"state": "DE-BW"
+},
 "*|welcome building": {
 "cc": "gb",
 "lat": 51.4517,
@@ -3872,6 +3878,12 @@
 "lat": 49.8068,
 "lon": 7.3007,
 "state": "DE-RP"
+},
+"de|weil am rhein": {
+"cc": "de",
+"lat": 47.5933,
+"lon": 7.6116,
+"state": "DE-BW"
 },
 "de|weimar": {
 "cc": "de",
