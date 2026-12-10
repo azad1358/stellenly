@@ -3405,6 +3405,12 @@
 "state": "DE-NW"
 },
 "de|nationwide": null,
+"de|neu-isenburg": {
+"cc": "de",
+"lat": 50.0464,
+"lon": 8.6718,
+"state": "DE-HE"
+},
 "de|neu-ulm": {
 "cc": "de",
 "lat": 48.3953,

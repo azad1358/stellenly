@@ -682,6 +682,11 @@
    "board": "deliverect",
    "company": "Deliverect"
   },
+  "delonghigroup": {
+   "ats": "recruitee",
+   "board": "delonghigroup",
+   "company": "De'Longhi Group"
+  },
   "deltavision": {
    "ats": "personio",
    "board": "deltavision",
@@ -3374,6 +3379,7 @@
   "instagrid": "2026-11-26",
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
+  "itmpower": "2026-12-10",
   "jawbuddy": "2026-12-02",
   "jetbrains": "2026-11-26",
   "joinmytrip": "2026-11-22",
@@ -3671,7 +3677,7 @@
   "vyrallabs": "2026-11-22",
   "w9rlimitedo": "2026-11-17",
   "wavestonegermanyag": "2026-10-27",
-  "waymo": "2026-10-27",
+  "waymo": "2026-12-10",
   "wayve": "2026-11-12",
   "weflow": "2026-11-26",
   "wellsterhealthtechgroup": "2026-11-25",
