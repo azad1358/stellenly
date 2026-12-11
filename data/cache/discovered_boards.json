@@ -224,6 +224,11 @@
    "board": "applike-group",
    "company": "Applike Group"
   },
+  "apryse": {
+   "ats": "lever",
+   "board": "apryse",
+   "company": "Apryse"
+  },
   "aquablubv": {
    "ats": "recruitee",
    "board": "aquablu",
@@ -2493,6 +2498,11 @@
    "board": "sophos",
    "company": "Sophos"
   },
+  "soracom": {
+   "ats": "workable",
+   "board": "soracom",
+   "company": "Soracom"
+  },
   "sosafe": {
    "ats": "ashby",
    "board": "sosafe",
@@ -2856,6 +2866,11 @@
    "board": "vestiairecollective",
    "company": "Vestiairecollective"
   },
+  "viessmann": {
+   "ats": "ashby",
+   "board": "viessmann",
+   "company": "Viessmann"
+  },
   "vinci": {
    "ats": "ashby",
    "board": "vinci",
@@ -3191,7 +3206,7 @@
   "brainproductsgmbh": "2026-11-18",
   "bridger": "2026-11-22",
   "brighteraitechnologiesgmbh": "2026-10-27",
-  "bromcomcomputersplc": "2026-10-30",
+  "bromcomcomputersplc": "2026-12-11",
   "bsimerchgmbh": "2026-10-27",
   "btthealthgmbh": "2026-10-27",
   "buildingradargmbh": "2026-10-27",
@@ -3227,6 +3242,7 @@
   "congrifypaymentsintelligenceanixopaycompany": "2026-11-22",
   "conipartnerag": "2026-11-14",
   "conroogmbh": "2026-11-26",
+  "constellrgmbh": "2026-12-11",
   "constructor": "2026-11-26",
   "constructorknowledg": "2026-11-08",
   "constructorlabs": "2026-12-05",
@@ -3387,6 +3403,7 @@
   "itmpower": "2026-12-10",
   "jawbuddy": "2026-12-02",
   "jetbrains": "2026-11-26",
+  "jfrog": "2026-12-11",
   "joinmytrip": "2026-11-22",
   "joy": "2026-11-20",
   "jumbo": "2026-11-09",
@@ -3511,7 +3528,7 @@
   "pennylanesas": "2026-11-03",
   "pentadocgruppe": "2026-10-30",
   "pertempserp": "2026-11-26",
-  "pflegia": "2026-11-11",
+  "pflegia": "2026-12-11",
   "picuscapitalgmbh": "2026-11-27",
   "pkconsult": "2026-11-07",
   "placedtechnologiesgmbh": "2026-11-18",
@@ -3626,7 +3643,7 @@
   "talk360": "2026-10-27",
   "tanganygmbh": "2026-10-27",
   "tangible": "2026-11-22",
-  "tanium": "2026-10-30",
+  "tanium": "2026-12-11",
   "tanso": "2026-11-24",
   "tarebase": "2026-10-30",
   "tavily": "2026-11-13",
