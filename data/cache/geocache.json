@@ -520,6 +520,12 @@
 "lon": -1.5105,
 "state": "GB-ENG"
 },
+"*|croydon": {
+"cc": "gb",
+"lat": 51.3737,
+"lon": -0.1003,
+"state": "GB-ENG"
+},
 "*|croydon office": {
 "cc": "gb",
 "lat": 51.3765,
@@ -2085,6 +2091,12 @@
 "lon": -82.4829,
 "state": "US-GA"
 },
+"*|warrington": {
+"cc": "gb",
+"lat": 53.4016,
+"lon": -2.5682,
+"state": "GB-ENG"
+},
 "*|weert": {
 "cc": "nl",
 "lat": 51.2356,
@@ -2408,6 +2420,12 @@
 "lat": 49.9446,
 "lon": 11.5744,
 "state": "DE-BY"
+},
+"de|belin": {
+"cc": "de",
+"lat": 51.9088,
+"lon": 14.1871,
+"state": "DE-BB"
 },
 "de|bensheim": {
 "cc": "de",

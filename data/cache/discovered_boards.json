@@ -1910,6 +1910,12 @@
    "board": "onetrust",
    "company": "onetrust"
   },
+  "oni": {
+   "ats": "lever",
+   "board": "oni",
+   "region": "eu",
+   "company": "Oni"
+  },
   "oniq": {
    "ats": "personio",
    "board": "oniq",
@@ -2614,6 +2620,11 @@
    "board": "taktile",
    "company": "Taktile"
   },
+  "talk360": {
+   "ats": "recruitee",
+   "board": "talk360",
+   "company": "Talk360"
+  },
   "tandemhealth": {
    "ats": "ashby",
    "board": "tandem-health",
@@ -2951,6 +2962,11 @@
    "board": "wayflyer",
    "company": "Wayflyer"
   },
+  "wearemove": {
+   "ats": "ashby",
+   "board": "wearemove",
+   "company": "Wearemove"
+  },
   "weekday1": {
    "ats": "workable",
    "board": "weekday-1",
@@ -2976,6 +2992,11 @@
    "board": "westernacher",
    "region": "eu",
    "company": "Westernacher"
+  },
+  "whalar": {
+   "ats": "greenhouse",
+   "board": "whalar",
+   "company": "Whalar"
   },
   "whalargroup": {
    "ats": "greenhouse",
@@ -3148,6 +3169,7 @@
   "allunitygmbh": "2026-11-22",
   "alpamihospitalitygmbh": "2026-11-25",
   "alpas": "2026-12-08",
+  "alphapetventuresgmbh": "2026-12-12",
   "alpineeagle": "2026-10-27",
   "alvaenergie": "2026-11-30",
   "ambio": "2026-11-10",
@@ -3206,6 +3228,7 @@
   "brainproductsgmbh": "2026-11-18",
   "bridger": "2026-11-22",
   "brighteraitechnologiesgmbh": "2026-10-27",
+  "bringlabsag": "2026-12-12",
   "bromcomcomputersplc": "2026-12-11",
   "bsimerchgmbh": "2026-10-27",
   "btthealthgmbh": "2026-10-27",
@@ -3228,8 +3251,8 @@
   "choco": "2026-11-10",
   "cision": "2026-11-01",
   "cityscience": "2026-10-27",
-  "clariness": "2026-11-06",
-  "clarinessgmbh": "2026-10-27",
+  "clariness": "2026-12-12",
+  "clarinessgmbh": "2026-12-12",
   "cloudstudios": "2026-11-17",
   "coachhub": "2026-12-04",
   "cocrafterycw24": "2026-11-05",
@@ -3401,7 +3424,9 @@
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
   "itmpower": "2026-12-10",
+  "ivcevidensia": "2026-12-12",
   "jawbuddy": "2026-12-02",
+  "jembergmbh": "2026-12-12",
   "jetbrains": "2026-11-26",
   "jfrog": "2026-12-11",
   "joinmytrip": "2026-11-22",
@@ -3467,7 +3492,7 @@
   "mollie": "2026-11-14",
   "momox": "2026-11-09",
   "moniepoint": "2026-12-02",
-  "montuuk": "2026-11-04",
+  "montuuk": "2026-12-12",
   "moonfare": "2026-10-27",
   "mooretk": "2026-11-22",
   "moss": "2026-11-26",
@@ -3632,7 +3657,7 @@
   "statista": "2026-11-26",
   "stealthstartupmobilityberlin": "2026-11-22",
   "stelldirvorgmbh": "2026-11-06",
-  "stenongmbh": "2026-10-29",
+  "stenongmbh": "2026-12-12",
   "sumup": "2026-11-26",
   "supabase": "2026-11-03",
   "superchat": "2026-11-30",
@@ -3640,7 +3665,6 @@
   "surgeaerogmbh": "2026-11-03",
   "swisspeakpartnersgmbh": "2026-10-27",
   "synthesia": "2026-11-08",
-  "talk360": "2026-10-27",
   "tanganygmbh": "2026-10-27",
   "tangible": "2026-11-22",
   "tanium": "2026-12-11",
@@ -3655,6 +3679,7 @@
   "teneo": "2026-11-27",
   "termios": "2026-10-27",
   "terraoneclimatesolutionsgmbh": "2026-12-03",
+  "terraquantum": "2026-12-12",
   "tetheroperationslimited": "2026-11-26",
   "thebettercat": "2026-11-14",
   "theconfigteam": "2026-11-27",
@@ -3730,7 +3755,7 @@
   "zattoo": "2026-11-26",
   "zeitgeistlabs": "2026-11-27",
   "zekjugmbh": "2026-11-29",
-  "zenjob": "2026-11-12",
+  "zenjob": "2026-12-12",
   "zentio": "2026-11-18",
   "zeotap": "2026-11-06"
  }
