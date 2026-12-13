@@ -276,6 +276,12 @@
 "lon": 5.3964,
 "state": "NL-NB"
 },
+"*|biarritz": {
+"cc": "fr",
+"lat": 43.4711,
+"lon": -1.5527,
+"state": "FR-NAQ"
+},
 "*|bicester": {
 "cc": "gb",
 "lat": 51.8988,
