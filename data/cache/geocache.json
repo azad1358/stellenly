@@ -1381,6 +1381,12 @@
 "lat": 46.9896,
 "lon": 6.9293
 },
+"*|neunkirchen": {
+"cc": "fr",
+"lat": 49.3533,
+"lon": 6.5565,
+"state": "FR-GES"
+},
 "*|new zealand": {
 "cc": "nz",
 "lat": -41.5001,
@@ -3626,6 +3632,12 @@
 "lat": 49.4519,
 "lon": 7.5543,
 "state": "DE-RP"
+},
+"de|ratingen": {
+"cc": "de",
+"lat": 51.2973,
+"lon": 6.8494,
+"state": "DE-NW"
 },
 "de|raunheim": {
 "cc": "de",
