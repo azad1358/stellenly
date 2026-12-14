@@ -21158,7 +21158,6 @@
 "h":"d8070773590e",
 "german":"required",
 "salary":null,
-"visa":false,
 "reloc":true
 },
 "365a8cc4d145c731cc64":{
@@ -24150,6 +24149,7 @@
 "h":"4ab24cb4823b",
 "german":"not_mentioned",
 "salary":null,
+"visa":true,
 "reloc":false
 },
 "3ec8b54136240b6dc73b":{
@@ -25513,8 +25513,8 @@
 },
 "42526976505d23f685b1":{
 "h":"7e146010ad64",
+"german":"required",
 "salary":null,
-"visa":false,
 "reloc":true
 },
 "42528899792b08b691c5":{
@@ -38689,6 +38689,7 @@
 },
 "640d74dda4c326839573":{
 "h":"231b6f688b33",
+"german":"nice_to_have",
 "salary":null,
 "visa":false,
 "reloc":false
@@ -42365,7 +42366,7 @@
 "h":"985bbaea8e95",
 "german":"required",
 "salary":null,
-"visa":false,
+"visa":true,
 "reloc":true
 },
 "6d818bb4bc9f3a1e20a4":{
@@ -47108,6 +47109,7 @@
 },
 "794c855d2cbaaaf84edc":{
 "h":"da39a3ee5e6b",
+"german":"not_mentioned",
 "salary":null,
 "visa":false,
 "reloc":false
@@ -48430,7 +48432,6 @@
 "7d160a88a2008efc1afd":{
 "h":"4d8e4d56216f",
 "german":"nice_to_have",
-"salary":null,
 "visa":false,
 "reloc":false
 },
@@ -71221,7 +71222,6 @@
 "h":"4c9be40e2fd7",
 "german":"not_mentioned",
 "salary":null,
-"visa":false,
 "reloc":false
 },
 "b6ff31ec644d26a8d3b8":{
@@ -73186,6 +73186,7 @@
 "bc190adec2dde725cbdf":{
 "h":"e8ff03c743c0",
 "german":"not_mentioned",
+"salary":null,
 "visa":false,
 "reloc":false
 },
@@ -76014,6 +76015,7 @@
 "h":"7339ce8e4960",
 "german":"not_mentioned",
 "salary":null,
+"visa":true,
 "reloc":false
 },
 "c3bc5297a49c06bf8e82":{
@@ -85577,6 +85579,7 @@
 },
 "dcfb442f7accb1628e50":{
 "h":"74f6dfe49c52",
+"german":"required",
 "salary":null,
 "visa":false,
 "reloc":false
@@ -88700,7 +88703,6 @@
 },
 "e4e9e968af9f631f9bb3":{
 "h":"2b230affc9ee",
-"german":"not_required",
 "salary":null,
 "visa":true,
 "reloc":false
