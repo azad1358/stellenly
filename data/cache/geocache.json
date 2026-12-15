@@ -861,6 +861,12 @@
 "lat": 51.7635,
 "lon": -0.2259
 },
+"*|haydock": {
+"cc": "gb",
+"lat": 53.4672,
+"lon": -2.6618,
+"state": "GB-ENG"
+},
 "*|headquarters": {
 "cc": "us",
 "lat": 43.7047,
@@ -1081,6 +1087,7 @@
 "lon": 4.4909,
 "state": "NL-ZH"
 },
+"*|lenham - avk centre of excellence": null,
 "*|liederbach office": null,
 "*|lille, upline, nord": null,
 "*|lille, upline, nord; paris, paris": null,
@@ -1431,6 +1438,12 @@
 "cc": "nl",
 "lat": 52.3731,
 "lon": 4.8925
+},
+"*|noordwijk": {
+"cc": "gb",
+"lat": 52.6286,
+"lon": 1.2924,
+"state": "GB-ENG"
 },
 "*|noranside": {
 "cc": "gb",
@@ -2491,6 +2504,12 @@
 "lat": 52.0191,
 "lon": 8.531,
 "state": "DE-NW"
+},
+"de|bisingen": {
+"cc": "de",
+"lat": 48.312,
+"lon": 8.9164,
+"state": "DE-BW"
 },
 "de|bochum": {
 "cc": "de",
