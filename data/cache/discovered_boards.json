@@ -284,6 +284,11 @@
    "board": "asteralabs",
    "company": "Asteralabs"
   },
+  "athereon": {
+   "ats": "personio",
+   "board": "athereon",
+   "company": "Athereon"
+  },
   "atira": {
    "ats": "ashby",
    "board": "atira",
@@ -298,6 +303,11 @@
    "ats": "ashby",
    "board": "augustus",
    "company": "Augustus"
+  },
+  "autarcenergy": {
+   "ats": "personio",
+   "board": "autarcenergy",
+   "company": "Autarcenergy"
   },
   "avantgarde": {
    "ats": "personio",
@@ -355,6 +365,11 @@
    "board": "berlitz",
    "company": "Berlitz"
   },
+  "betterdoc": {
+   "ats": "personio",
+   "board": "betterdoc",
+   "company": "Betterdoc"
+  },
   "bettermile": {
    "ats": "ashby",
    "board": "bettermile",
@@ -364,6 +379,11 @@
    "ats": "lever",
    "board": "bigblue",
    "company": "Bigblue"
+  },
+  "bitconsulting": {
+   "ats": "personio",
+   "board": "bit-consulting",
+   "company": "Bit Consulting"
   },
   "bjak": {
    "ats": "ashby",
@@ -454,6 +474,11 @@
    "ats": "workable",
    "board": "cara-care",
    "company": "Cara Care"
+  },
+  "carbmee": {
+   "ats": "personio",
+   "board": "carbmee",
+   "company": "Carbmee"
   },
   "causaprima": {
    "ats": "ashby",
@@ -1154,6 +1179,11 @@
    "board": "h2fly-gmbh",
    "company": "H2FLY GmbH"
   },
+  "hades": {
+   "ats": "personio",
+   "board": "hades",
+   "company": "Hades"
+  },
   "happyrobotai": {
    "ats": "ashby",
    "board": "happyrobot.ai",
@@ -1213,6 +1243,11 @@
    "ats": "personio",
    "board": "holy",
    "company": "Holy"
+  },
+  "homaris": {
+   "ats": "personio",
+   "board": "homaris",
+   "company": "Homaris"
   },
   "hop": {
    "ats": "lever",
@@ -1770,6 +1805,11 @@
    "board": "munich-electrification",
    "company": "Munich Electrification"
   },
+  "muraytech": {
+   "ats": "personio",
+   "board": "muraytech",
+   "company": "Muraytech"
+  },
   "mymoneymatters": {
    "ats": "ashby",
    "board": "mymoneymatters",
@@ -1895,6 +1935,11 @@
    "ats": "recruitee",
    "board": "odysseyhotelgroup",
    "company": "Odyssey Hotel Group"
+  },
+  "ohso": {
+   "ats": "personio",
+   "board": "oh-so",
+   "company": "Oh So"
   },
   "omaze": {
    "ats": "ashby",
@@ -2102,6 +2147,11 @@
    "board": "pleo",
    "company": "Pleo"
   },
+  "powerustalentteam": {
+   "ats": "personio",
+   "board": "powerus",
+   "company": "PowerUs Talent Team"
+  },
   "pplwise": {
    "ats": "ashby",
    "board": "pplwise",
@@ -2226,10 +2276,20 @@
    "board": "Redis",
    "company": "Redis"
   },
+  "reeeliance": {
+   "ats": "personio",
+   "board": "reeeliance",
+   "company": "Reeeliance"
+  },
   "reflexaerospacegmbh": {
    "ats": "personio",
    "board": "reflex-aerospace-gmbh",
    "company": "Reflex Aerospace GmbH"
+  },
+  "reimagine": {
+   "ats": "personio",
+   "board": "reimagine",
+   "company": "Reimagine"
   },
   "reindeerai": {
    "ats": "ashby",
@@ -3357,6 +3417,7 @@
   "exotec": "2026-12-05",
   "famedlygmbh": "2026-11-16",
   "fastleappartners": "2026-11-08",
+  "feather": "2026-12-15",
   "fertohealthgmbh": "2026-10-27",
   "feverup": "2026-11-26",
   "figma": "2026-10-29",
@@ -3560,7 +3621,7 @@
   "otherworldly": "2026-12-14",
   "overflygmbh": "2026-11-22",
   "oviva": "2026-12-03",
-  "oysterbayventurecapital": "2026-11-04",
+  "oysterbayventurecapital": "2026-12-15",
   "p3a": "2026-11-26",
   "paicon": "2026-10-27",
   "paintgun": "2026-11-27",
