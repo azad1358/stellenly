@@ -6,8 +6,9 @@ name: Deploy website
 #   2. build/build_site.py: blog, weekly job-market report, city/field pages, company pages, News page, Skill check
 #      data, sitemap, RSS
 #   3. build/job_pages.py: one page per job (schema.org JobPosting for Google's job search)
-#   4. publish to GitHub Pages, ping search engines (IndexNow, Google Indexing API), send personal Telegram job alerts
-#      (build/telegram_alerts.py; the bot itself is supabase/functions/telegram-bot)
+#   4. publish to GitHub Pages, ping search engines (IndexNow, Google Indexing API), post new jobs to the Telegram channel
+#      (build/telegram_post.py) and send personal Telegram job alerts (build/telegram_alerts.py; the bot itself is
+#      supabase/functions/telegram-bot)
 #   5. post the code changes since the last post to the Discord #changelog channel (build/discord_post.py;
 #      only real changes, not the bot's data updates)
 # Generated pages are NOT committed; they are rebuilt on every deploy. Only the files a build cannot recreate are
@@ -161,6 +162,29 @@ jobs:
           blob=$(git hash-object -w build/.google_indexing_state.json)
           tree=$(printf '100644 blob %s\tgoogle_indexing_state.json\n' "$blob" | git mktree)
           git push -q -f origin "$(git commit-tree "$tree" -m "Google Indexing API state")":refs/heads/bot-state
+      # Posted jobs are remembered on the branch "telegram-state" (same reason as above: a lost state posts jobs twice).
+      - name: Telegram channel state from the "telegram-state" branch
+        run: |
+          git fetch -q --depth 1 origin telegram-state \
+            && git show FETCH_HEAD:telegram_state.json > build/.telegram_state.json \
+            || echo "No saved state yet: starting fresh"
+      - name: Post new jobs to the Telegram channel
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+        run: python build/telegram_post.py
+      - name: Save the Telegram channel state to the "telegram-state" branch
+        if: always() && hashFiles('build/.telegram_state.json') != ''
+        env:
+          GIT_AUTHOR_NAME: site-bot
+          GIT_AUTHOR_EMAIL: site-bot@users.noreply.github.com
+          GIT_COMMITTER_NAME: site-bot
+          GIT_COMMITTER_EMAIL: site-bot@users.noreply.github.com
+        run: |
+          blob=$(git hash-object -w build/.telegram_state.json)
+          tree=$(printf '100644 blob %s\ttelegram_state.json\n' "$blob" | git mktree)
+          git push -q -f origin "$(git commit-tree "$tree" -m "Telegram channel state")":refs/heads/telegram-state
       - name: Personal Telegram job alerts (each subscriber's new matching jobs)
         continue-on-error: true
         env:
