@@ -716,6 +716,12 @@
 "lat": 51.52,
 "lon": -0.1046
 },
+"*|folkestone, kent, royaume-uni": {
+"cc": "gb",
+"lat": 51.0791,
+"lon": 1.1794,
+"state": "GB-ENG"
+},
 "*|fontenay-aux-roses": {
 "cc": "fr",
 "lat": 48.7911,

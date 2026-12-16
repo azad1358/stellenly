@@ -743,6 +743,11 @@
    "board": "deepslate",
    "company": "Deepslate"
   },
+  "deepsource": {
+   "ats": "workable",
+   "board": "deepsource",
+   "company": "Deepsource"
+  },
   "deeptechrecruitment": {
    "ats": "ashby",
    "board": "deeptech-recruitment",
@@ -3535,6 +3540,7 @@
   "hellofresh": "2026-11-26",
   "hemaelectronicgmbh": "2026-11-06",
   "hillsideassetslimited": "2026-11-11",
+  "hiservgmbh": "2026-12-16",
   "hivebuy": "2026-12-03",
   "holidu": "2026-12-05",
   "homecomanagementgmbh": "2026-11-22",
