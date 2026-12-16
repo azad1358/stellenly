@@ -1399,6 +1399,12 @@
 "lat": -41.5001,
 "lon": 172.8344
 },
+"*|newcastle": {
+"cc": "gb",
+"lat": 54.9738,
+"lon": -1.6132,
+"state": "GB-ENG"
+},
 "*|newcastle upon tyne": {
 "cc": "gb",
 "lat": 54.9738,
