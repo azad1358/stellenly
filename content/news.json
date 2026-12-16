@@ -1,10 +1,46 @@
 {
  "items": [
   {
+   "title": "PODCAST: What to expect in Germany in 2027, from politics and immigration to everyday life",
+   "summary": "This week we talk about the big changes that people in Germany should expect in 2027, Chancellor Friedrich Merz’s speech at the G20 summit calling out Russia, the state of German politics and fireworks culture.",
+   "source": "The Local Germany",
+   "link": "https://www.thelocal.de/20261216/podcast-what-to-expect-in-germany-in-2027-from-politics-and-immigration-to-everyday-life",
+   "date": "2026-12-16T11:01:06+01:00",
+   "topic": "visa",
+   "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/Germany-in-Focus-home-page-6.jpg@webp"
+  },
+  {
+   "title": "German Pension Fund May Reach €2.6 Trillion, Bundesbank Says",
+   "summary": "",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFU0aXlvckhEWDlOVTdWNDJPX3pueFRlZ1NrdmltMUN3UVg2dUktajVqdEdQck1JY01oQVo4QTM1Q19OMi1PTWdZMVpJd1k1YVo3dVkta3hHcEdsb3U2dXc3N2h3Qm05bUUtVzVIcnI2YnNuU1VhOG1RYnVEcjQ3UnFEdUNaNHkxTTkxNDZvUGNIb1pILWdLclFKQ0lGbUowZ1htS29BUWFXZURlMXc?oc=5",
+   "date": "2026-12-16T11:00:00+00:00",
+   "topic": "living",
+   "image": null
+  },
+  {
+   "title": "EVs are booming in Europe, but German carmakers are falling behind",
+   "summary": "Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?",
+   "source": "DW",
+   "link": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-ger-1023-rdf",
+   "date": "2026-12-16T09:39:00+00:00",
+   "topic": "living",
+   "image": "https://static.dw.com/image/75748967_6.jpg"
+  },
+  {
    "title": "Germany: Success of AfD puts democracy to the test",
    "summary": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
    "source": "DW",
    "link": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-ger-1023-rdf",
+   "date": "2026-12-15T22:06:00+00:00",
+   "topic": "visa",
+   "image": "https://static.dw.com/image/69205256_6.jpg"
+  },
+  {
+   "title": "Germany: Success of far-right AfD puts democracy to the test",
+   "summary": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
+   "source": "DW",
+   "link": "https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-ger-1023-rdf",
    "date": "2026-12-15T22:06:00+00:00",
    "topic": "visa",
    "image": "https://static.dw.com/image/69205256_6.jpg"
