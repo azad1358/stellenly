@@ -251,6 +251,10 @@
   "file": "DEU Rostock COA.svg",
   "img": "img/coa/city-rostock.png"
  },
+ "city:Saarbrücken": {
+  "file": "DEU Saarbruecken COA.svg",
+  "img": "img/coa/city-saarbruecken.png"
+ },
  "city:Siegen": {
   "file": "Wappen Siegen.svg",
   "img": "img/coa/city-siegen.png"
