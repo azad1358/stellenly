@@ -1308,6 +1308,12 @@
 "lon": 8.9875,
 "state": "CH-TI"
 },
+"*|metz": {
+"cc": "fr",
+"lat": 49.1197,
+"lon": 6.1764,
+"state": "FR-GES"
+},
 "*|michendorf": {
 "cc": "de",
 "lat": 52.2871,
@@ -1356,6 +1362,12 @@
 "cc": "nl",
 "lat": 52.2958,
 "lon": 5.1634
+},
+"*|nancy": {
+"cc": "fr",
+"lat": 48.6937,
+"lon": 6.1834,
+"state": "FR-GES"
 },
 "*|nantes; paris": {
 "cc": "fr",
@@ -1833,6 +1845,12 @@
 "cc": "gb",
 "lat": 53.3807,
 "lon": -1.4702,
+"state": "GB-ENG"
+},
+"*|shrewsbury": {
+"cc": "gb",
+"lat": 52.7078,
+"lon": -2.7541,
 "state": "GB-ENG"
 },
 "*|sidcup": {
