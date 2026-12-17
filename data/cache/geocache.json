@@ -238,6 +238,12 @@
 "lon": -4.0226,
 "state": "GB-SCT"
 },
+"*|benelux": {
+"cc": "lu",
+"lat": 49.854,
+"lon": 6.3169,
+"state": null
+},
 "*|berkshire": {
 "cc": "gb",
 "lat": 51.4535,
@@ -3508,6 +3514,12 @@
 "state": "DE-NW"
 },
 "de|nationwide": null,
+"de|neckarsulm": {
+"cc": "de",
+"lat": 49.1917,
+"lon": 9.2249,
+"state": "DE-BW"
+},
 "de|neu-isenburg": {
 "cc": "de",
 "lat": 50.0464,
@@ -3873,6 +3885,12 @@
 "lat": 51.1722,
 "lon": 7.0846,
 "state": "DE-NW"
+},
+"de|stade": {
+"cc": "de",
+"lat": 53.5998,
+"lon": 9.4754,
+"state": "DE-NI"
 },
 "de|stetten am kalten markt": {
 "cc": "de",

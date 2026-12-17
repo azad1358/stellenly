@@ -1734,6 +1734,11 @@
    "board": "luminovo",
    "company": "Luminovo GmbH"
   },
+  "lupapets": {
+   "ats": "ashby",
+   "board": "lupapets",
+   "company": "Lupa Pets"
+  },
   "luscii": {
    "ats": "recruitee",
    "board": "luscii",
@@ -3917,6 +3922,7 @@
   "yldcom": "2026-11-28",
   "youcould": "2026-11-18",
   "yzrcapital": "2026-11-17",
+  "z3industriesgmbh": "2026-12-17",
   "zattoo": "2026-11-26",
   "zeitgeistlabs": "2026-11-27",
   "zekjugmbh": "2026-11-29",
