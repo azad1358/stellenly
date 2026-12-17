@@ -10544,7 +10544,7 @@
 "18d6b135a8b299de62c3":{
 "h":"011b4f948dd2",
 "salary":null,
-"visa":false,
+"visa":true,
 "reloc":true
 },
 "18e094c799cd79a9b0fe":{
@@ -32601,7 +32601,7 @@
 },
 "51ae92b3e4fde923ad08":{
 "h":"f2a3a817920c",
-"german":"nice_to_have",
+"german":"required",
 "salary":null,
 "visa":false,
 "reloc":false
@@ -69737,7 +69737,7 @@
 "h":"b29196d7a637",
 "german":"not_mentioned",
 "salary":null,
-"visa":false,
+"visa":true,
 "reloc":false
 },
 "aca84e23185b217752aa":{
