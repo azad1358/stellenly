@@ -1870,6 +1870,11 @@
    "board": "natuvion",
    "company": "Natuvion GmbH"
   },
+  "navflex": {
+   "ats": "ashby",
+   "board": "navflex",
+   "company": "Navflex"
+  },
   "nebuly": {
    "ats": "ashby",
    "board": "nebuly",
@@ -3611,6 +3616,7 @@
   "largespacestructuresgmbh": "2026-11-30",
   "lemvosgmbh": "2026-11-04",
   "life360": "2026-12-16",
+  "liganovamashltd": "2026-12-17",
   "limatica": "2026-10-29",
   "livellogmbh": "2026-11-22",
   "livestorm": "2026-12-16",

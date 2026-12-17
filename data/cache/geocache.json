@@ -397,6 +397,12 @@
 "lat": 53.5656,
 "lon": -0.5539
 },
+"*|brugg": {
+"cc": "ch",
+"lat": 47.4825,
+"lon": 8.2086,
+"state": "CH-AG"
+},
 "*|brunssum, netherlands": {
 "cc": "nl",
 "lat": 50.9438,
