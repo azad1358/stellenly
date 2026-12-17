@@ -1969,6 +1969,12 @@
 "lat": 52.2691,
 "lon": -1.8959
 },
+"*|sucy-en-brie": {
+"cc": "fr",
+"lat": 48.7711,
+"lon": 2.5221,
+"state": "FR-IDF"
+},
 "*|suffolk": {
 "cc": "gb",
 "lat": 52.241,
@@ -2142,6 +2148,12 @@
 "lat": 45.2385,
 "lon": 5.8882,
 "state": "FR-ARA"
+},
+"*|villars-sur-glâne, fribourg": {
+"cc": "ch",
+"lat": 46.7913,
+"lon": 7.1162,
+"state": "CH-FR"
 },
 "*|villejuif": {
 "cc": "fr",
@@ -2521,7 +2533,8 @@
 "de|berliini": {
 "cc": "de",
 "lat": 52.5174,
-"lon": 13.3951
+"lon": 13.3951,
+"state": "DE-BE"
 },
 "de|berlin": {
 "cc": "de",
