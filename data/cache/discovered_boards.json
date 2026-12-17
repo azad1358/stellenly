@@ -35,6 +35,11 @@
    "board": "8returns",
    "company": "8returns GmbH"
   },
+  "a2mac1": {
+   "ats": "workable",
+   "board": "a2mac1",
+   "company": "A2Mac1"
+  },
   "abacum": {
    "ats": "ashby",
    "board": "abacum",
@@ -2978,6 +2983,11 @@
    "board": "userlane",
    "company": "Userlane"
   },
+  "vclusterlabs": {
+   "ats": "ashby",
+   "board": "vClusterLabs",
+   "company": "Vclusterlabs"
+  },
   "vendavo": {
    "ats": "lever",
    "board": "vendavo",
@@ -3692,7 +3702,7 @@
   "paicon": "2026-10-27",
   "paintgun": "2026-11-27",
   "pajughaftungsbeschrnkt": "2026-10-27",
-  "palantir": "2026-10-28",
+  "palantir": "2026-12-17",
   "pamonogmbh": "2026-11-03",
   "parloa": "2026-12-10",
   "particula": "2026-12-04",

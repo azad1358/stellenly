@@ -437,6 +437,12 @@
 },
 "*|cambridge - coldhams rd (editions)": null,
 "*|cambridge / hybrid": null,
+"*|cambridge, cambridgeshire, vereinigtes königreich": {
+"cc": "gb",
+"lat": 52.1976,
+"lon": 0.1392,
+"state": "GB-ENG"
+},
 "*|cambridge, ma": {
 "cc": "us",
 "lat": 42.3656,
