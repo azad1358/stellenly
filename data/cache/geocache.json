@@ -940,6 +940,12 @@
 "lon": 9.5772,
 "state": "DE-NI"
 },
+"*|houten": {
+"cc": "nl",
+"lat": 52.0081,
+"lon": 5.1777,
+"state": "NL-UT"
+},
 "*|hove office": {
 "cc": "au",
 "lat": -35.0084,
