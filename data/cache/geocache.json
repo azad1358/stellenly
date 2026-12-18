@@ -81,6 +81,12 @@
 "lon": 5.2093,
 "state": "NL-FL"
 },
+"*|ams1": {
+"cc": "nl",
+"lat": 52.3917,
+"lon": 4.6644,
+"state": "NL-NH"
+},
 "*|amsterdam": {
 "cc": "nl",
 "lat": 52.3731,
