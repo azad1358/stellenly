@@ -75,6 +75,10 @@
   "file": "Dresden Stadtwappen.svg",
   "img": "img/coa/city-dresden.png"
  },
+ "city:Duisburg": {
+  "file": "DEU Duisburg COA.svg",
+  "img": "img/coa/city-duisburg.png"
+ },
  "city:Düsseldorf": {
   "file": "DEU Düsseldorf COA.svg",
   "img": "img/coa/city-duesseldorf.png"
