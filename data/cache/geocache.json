@@ -1377,6 +1377,12 @@
 "lat": 52.0422,
 "lon": -0.7575
 },
+"*|milton park": {
+"cc": "ca",
+"lat": 45.5088,
+"lon": -73.5765,
+"state": "CA-QC"
+},
 "*|montpellier": {
 "cc": "fr",
 "lat": 43.6112,
