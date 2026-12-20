@@ -19845,6 +19845,13 @@
 "visa":true,
 "reloc":true
 },
+"2f36c5c368e2176e6649":{
+"h":"439f401f4899",
+"german":"required",
+"salary":null,
+"visa":false,
+"reloc":false
+},
 "2f4cae8425a5b058ebd9":{
 "h":"b0c49400ddc2",
 "salary":null,
@@ -55676,6 +55683,13 @@
 "87740d79b33d21f54c4a":{
 "h":"080b1b3f5341",
 "german":"required",
+"salary":null,
+"visa":false,
+"reloc":false
+},
+"8779ac4afaff463b4b5c":{
+"h":"dcb0728a55bd",
+"german":"not_mentioned",
 "salary":null,
 "visa":false,
 "reloc":false
