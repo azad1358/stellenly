@@ -234,6 +234,11 @@
    "board": "applike-group",
    "company": "Applike Group"
   },
+  "appsamurai": {
+   "ats": "lever",
+   "board": "appsamurai",
+   "company": "Appsamurai"
+  },
   "apryse": {
    "ats": "lever",
    "board": "apryse",
@@ -2137,6 +2142,11 @@
    "board": "peec",
    "company": "Peec AI"
   },
+  "pencil": {
+   "ats": "ashby",
+   "board": "pencil",
+   "company": "Pencil"
+  },
   "pendo": {
    "ats": "greenhouse",
    "board": "pendo",
@@ -2267,6 +2277,11 @@
    "ats": "workable",
    "board": "prosci",
    "company": "Prosci"
+  },
+  "provectus": {
+   "ats": "lever",
+   "board": "provectus",
+   "company": "Provectus"
   },
   "proximafusiongmbh": {
    "ats": "ashby",

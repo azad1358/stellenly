@@ -1124,6 +1124,12 @@
 "state": "NL-ZH"
 },
 "*|lenham - avk centre of excellence": null,
+"*|les ulis": {
+"cc": "fr",
+"lat": 48.6817,
+"lon": 2.1702,
+"state": "FR-IDF"
+},
 "*|liederbach office": null,
 "*|lille, upline, nord": null,
 "*|lille, upline, nord; paris, paris": null,
