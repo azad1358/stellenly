@@ -133,6 +133,7 @@
 "lat": 52.3731,
 "lon": 4.8925
 },
+"*|and eligible to work in": null,
 "*|any": {
 "cc": "in",
 "lat": 8.5794,
@@ -1962,6 +1963,12 @@
 "cc": "ch",
 "lat": 47.3269,
 "lon": 8.4901
+},
+"*|stockport": {
+"cc": "gb",
+"lat": 53.4079,
+"lon": -2.1602,
+"state": "GB-ENG"
 },
 "*|stoke-on-trent": {
 "cc": "gb",

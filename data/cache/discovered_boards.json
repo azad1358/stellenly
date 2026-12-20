@@ -1208,6 +1208,11 @@
    "board": "graswald",
    "company": "Graswald"
   },
+  "grey": {
+   "ats": "greenhouse",
+   "board": "grey",
+   "company": "Grey"
+  },
   "gridscalegmbh": {
    "ats": "recruitee",
    "board": "gridscale",
