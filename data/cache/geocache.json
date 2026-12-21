@@ -289,6 +289,12 @@
 "lon": 5.3964,
 "state": "NL-NB"
 },
+"*|besthorpe": {
+"cc": "gb",
+"lat": 52.5218,
+"lon": 1.0625,
+"state": "GB-ENG"
+},
 "*|biarritz": {
 "cc": "fr",
 "lat": 43.4711,
