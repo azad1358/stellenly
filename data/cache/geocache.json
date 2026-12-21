@@ -1651,6 +1651,12 @@
 "lat": 48.8535,
 "lon": 2.3484
 },
+"*|park royal": {
+"cc": "gb",
+"lat": 51.5264,
+"lon": -0.2839,
+"state": "GB-ENG"
+},
 "*|penzberg": {
 "cc": "de",
 "lat": 47.7519,

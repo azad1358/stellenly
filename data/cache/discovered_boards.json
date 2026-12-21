@@ -1630,6 +1630,11 @@
    "board": "kyra",
    "company": "Kyra"
   },
+  "lalamove": {
+   "ats": "lever",
+   "board": "lalamove",
+   "company": "Lalamove"
+  },
   "laminarprojects": {
    "ats": "lever",
    "board": "laminarprojects",
@@ -3552,7 +3557,7 @@
   "figma": "2026-10-29",
   "finn": "2026-11-27",
   "finodataservicesgmbh": "2026-11-22",
-  "finperksgmbh": "2026-11-12",
+  "finperksgmbh": "2026-12-21",
   "fireblocks": "2026-12-07",
   "firesprite": "2026-12-13",
   "firstmomentumventures": "2026-12-04",
@@ -3591,6 +3596,7 @@
   "glow25byprimalstateperformancegmbh": "2026-11-17",
   "glsnxt": "2026-11-26",
   "goegmbh": "2026-11-15",
+  "goodhoodgmbhnebenande": "2026-12-21",
   "gravity9": "2026-11-21",
   "greenfieldcapitalmanagementgmbh": "2026-12-02",
   "greenventorygmbh": "2026-11-17",
@@ -3609,6 +3615,7 @@
   "hillsideassetslimited": "2026-11-11",
   "hiservgmbh": "2026-12-16",
   "hivebuy": "2026-12-03",
+  "hmsbergbauag": "2026-12-21",
   "holidu": "2026-12-05",
   "homecomanagementgmbh": "2026-11-22",
   "hopnug": "2026-10-27",
@@ -3803,6 +3810,7 @@
   "pulsepowerholdinggmbh": "2026-12-15",
   "pultgmbh": "2026-10-27",
   "pvcase": "2026-10-29",
+  "pxdynamicsgmbh": "2026-12-21",
   "qadogmbh": "2026-10-27",
   "qonto": "2026-11-10",
   "qualtrics": "2026-12-06",
