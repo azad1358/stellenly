@@ -1850,6 +1850,11 @@
    "board": "merge",
    "company": "Merge"
   },
+  "mfiles": {
+   "ats": "workable",
+   "board": "m-files",
+   "company": "M Files"
+  },
   "miaplaza": {
    "ats": "recruitee",
    "board": "miaplaza",
@@ -2653,6 +2658,11 @@
    "ats": "lever",
    "board": "shieldai",
    "company": "Shieldai"
+  },
+  "shiftmove": {
+   "ats": "workable",
+   "board": "shiftmove",
+   "company": "Shiftmove"
   },
   "shipzero": {
    "ats": "personio",
@@ -3503,7 +3513,7 @@
   "camunda": "2026-11-26",
   "caronsale": "2026-11-26",
   "catapultsports": "2026-12-04",
-  "catonetworks": "2026-11-16",
+  "catonetworks": "2026-12-22",
   "cbreglobalworkplacesolutionsdatacentersolutions": "2026-12-16",
   "cddsag": "2026-10-28",
   "celllabs": "2026-12-02",
