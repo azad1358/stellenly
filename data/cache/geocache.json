@@ -501,6 +501,7 @@
 "lon": 2.0389,
 "state": "FR-IDF"
 },
+"*|ch-kaisergaust": null,
 "*|charmes, grand est": {
 "cc": "fr",
 "lat": 48.3725,
@@ -730,6 +731,7 @@
 "lat": 51.0,
 "lon": 10.0
 },
+"*|europe | netherland": null,
 "*|evreux": {
 "cc": "fr",
 "lat": 49.0269,
@@ -2046,6 +2048,12 @@
 "lat": -33.8698,
 "lon": 151.2083
 },
+"*|telford": {
+"cc": "gb",
+"lat": 52.6781,
+"lon": -2.4514,
+"state": "GB-ENG"
+},
 "*|the hague - hybrid": null,
 "*|the hague, zuid-holland, netherlands": {
 "cc": "nl",
@@ -2729,6 +2737,12 @@
 "lat": 49.8728,
 "lon": 8.6512,
 "state": "DE-HE"
+},
+"de|de-penzberg": {
+"cc": "de",
+"lat": 47.7519,
+"lon": 11.3763,
+"state": "DE-BY"
 },
 "de|delitzsch": {
 "cc": "de",

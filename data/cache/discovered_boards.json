@@ -1082,6 +1082,11 @@
    "board": "fender",
    "company": "Fender"
   },
+  "finagra": {
+   "ats": "ashby",
+   "board": "finagra",
+   "company": "Finagra"
+  },
   "finary": {
    "ats": "ashby",
    "board": "finary",
@@ -1303,6 +1308,11 @@
    "ats": "ashby",
    "board": "hirehire",
    "company": "Hirehire"
+  },
+  "hiveapp": {
+   "ats": "ashby",
+   "board": "hive.app",
+   "company": "Hive.app"
   },
   "hivemqgmbh": {
    "ats": "ashby",
@@ -1880,6 +1890,11 @@
    "board": "mondoo",
    "company": "Mondoo"
   },
+  "moneybox": {
+   "ats": "ashby",
+   "board": "moneybox",
+   "company": "Moneybox"
+  },
   "moonpay": {
    "ats": "lever",
    "board": "moonpay",
@@ -2010,6 +2025,11 @@
    "ats": "ashby",
    "board": "npv",
    "company": "Npv"
+  },
+  "nscglobal": {
+   "ats": "ashby",
+   "board": "nsc-global",
+   "company": "Nsc Global"
   },
   "nubank": {
    "ats": "ashby",
@@ -3004,6 +3024,11 @@
    "board": "true-talent-solutions-partners",
    "company": "True Talent Solutions Partners"
   },
+  "trulioo": {
+   "ats": "ashby",
+   "board": "trulioo",
+   "company": "Trulioo"
+  },
   "trustedshopssede": {
    "ats": "recruitee",
    "board": "trustedshops",
@@ -3740,7 +3765,7 @@
   "miralot": "2026-12-14",
   "mmaahberlingmbh": "2026-12-09",
   "mobileye": "2026-11-26",
-  "mollie": "2026-11-14",
+  "mollie": "2026-12-22",
   "momox": "2026-11-09",
   "moniepoint": "2026-12-02",
   "montuuk": "2026-12-12",
@@ -3764,6 +3789,7 @@
   "networkcorporatefinance": "2026-11-17",
   "neuralframes": "2026-10-27",
   "neuraumventuresgmbh": "2026-12-04",
+  "newclimateinstitute": "2026-12-22",
   "newsweek": "2026-11-25",
   "nexoya": "2026-10-28",
   "nextcloud": "2026-11-26",
@@ -3776,7 +3802,6 @@
   "northbound": "2026-11-30",
   "notion": "2026-11-08",
   "novantaeuropegmbh": "2026-11-16",
-  "nscglobal": "2026-10-30",
   "nulegalgmbh": "2026-11-19",
   "nviso": "2026-11-26",
   "okta": "2026-10-28",
