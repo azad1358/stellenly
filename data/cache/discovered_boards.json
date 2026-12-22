@@ -10,6 +10,11 @@
    "board": "1global",
    "company": "1Global"
   },
+  "360dialoggmbh": {
+   "ats": "workable",
+   "board": "360dialog-gmbh",
+   "company": "360Dialog Gmbh"
+  },
   "360learning": {
    "ats": "lever",
    "board": "360learning",
@@ -2283,6 +2288,11 @@
    "board": "Profound",
    "company": "Profound"
   },
+  "projectq": {
+   "ats": "ashby",
+   "board": "project-q",
+   "company": "Project Q"
+  },
   "propellerhead": {
    "ats": "lever",
    "board": "propellerhead",
@@ -2608,6 +2618,12 @@
    "board": "sharkninjaoperatingllc",
    "company": "Sharkninjaoperatingllc"
   },
+  "sharpistgmbh": {
+   "ats": "recruitee",
+   "board": "sharpist",
+   "region": "https://career.sharpist.com",
+   "company": "Sharpist GmbH"
+  },
   "shield": {
    "ats": "ashby",
    "board": "shield",
@@ -2755,6 +2771,11 @@
    "ats": "ashby",
    "board": "stackfuel",
    "company": "Stackfuel"
+  },
+  "starforge": {
+   "ats": "ashby",
+   "board": "starforge",
+   "company": "Starforge"
   },
   "stealthrocketrystartup": {
    "ats": "ashby",
@@ -3580,7 +3601,7 @@
   "forteilgmbhbonify": "2026-11-30",
   "freenow": "2026-11-26",
   "freshcellssystemsengineeringgmbh": "2026-11-03",
-  "funded": "2026-11-03",
+  "funded": "2026-12-22",
   "futurail": "2026-12-03",
   "futuredemand": "2026-12-02",
   "gameduell": "2026-11-17",
@@ -3746,6 +3767,7 @@
   "newsweek": "2026-11-25",
   "nexoya": "2026-10-28",
   "nextcloud": "2026-11-26",
+  "nfon": "2026-12-22",
   "nickel": "2026-11-23",
   "nmcsa": "2026-11-30",
   "nmi": "2026-11-26",

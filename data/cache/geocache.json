@@ -747,6 +747,7 @@
 "lat": 51.52,
 "lon": -0.1046
 },
+"*|fieldbased": null,
 "*|folkestone, kent, royaume-uni": {
 "cc": "gb",
 "lat": 51.0791,
@@ -1965,6 +1966,12 @@
 "cc": "ch",
 "lat": 46.6919,
 "lon": 7.6775
+},
+"*|st. gallen": {
+"cc": "ch",
+"lat": 47.4256,
+"lon": 9.3762,
+"state": "CH-SG"
 },
 "*|staines": {
 "cc": "gb",
