@@ -1768,6 +1768,11 @@
    "board": "loftorbital",
    "company": "Loftorbital"
   },
+  "lovable": {
+   "ats": "ashby",
+   "board": "lovable",
+   "company": "Lovable"
+  },
   "lovehoneygroup": {
    "ats": "lever",
    "board": "lovehoneygroup",
@@ -2999,6 +3004,12 @@
    "board": "tonies",
    "company": "Tonies"
   },
+  "trackmanas": {
+   "ats": "recruitee",
+   "board": "trackman",
+   "region": "https://careers.trackman.com",
+   "company": "Trackman A/S"
+  },
   "trading212": {
    "ats": "ashby",
    "board": "trading212",
@@ -3588,6 +3599,7 @@
   "elevenlabs": "2026-11-26",
   "elvera": "2026-12-09",
   "emailmarketingagentur": "2026-11-01",
+  "emergetech": "2026-12-23",
   "emilgroupgmbh": "2026-11-22",
   "emnify": "2026-12-09",
   "emplyfy": "2026-12-10",
@@ -3880,7 +3892,7 @@
   "raisin": "2026-11-26",
   "rapidpioneers": "2026-11-26",
   "reactivemarkets": "2026-11-11",
-  "reddit": "2026-11-23",
+  "reddit": "2026-12-23",
   "relex": "2026-10-30",
   "remihealthgmbh": "2026-11-22",
   "remotewoman": "2026-10-28",
@@ -3941,7 +3953,7 @@
   "speakerconnectiongmbhcokg": "2026-11-18",
   "sphere": "2026-11-30",
   "spotify": "2026-11-07",
-  "spotixxgmbh": "2026-11-23",
+  "spotixxgmbh": "2026-12-23",
   "spotmyenergygmbh": "2026-12-04",
   "spreadgmbh": "2026-11-26",
   "stablenergy": "2026-11-30",
