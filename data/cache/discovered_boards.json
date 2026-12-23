@@ -1082,6 +1082,11 @@
    "board": "fender",
    "company": "Fender"
   },
+  "fieldguide": {
+   "ats": "ashby",
+   "board": "fieldguide",
+   "company": "Fieldguide"
+  },
   "finagra": {
    "ats": "ashby",
    "board": "finagra",
@@ -2674,6 +2679,11 @@
    "board": "shipzero",
    "company": "Shipzero"
   },
+  "sierra": {
+   "ats": "ashby",
+   "board": "Sierra",
+   "company": "Sierra"
+  },
   "signode": {
    "ats": "recruitee",
    "board": "signode",
@@ -3758,6 +3768,7 @@
   "lufthansainnovationhubgmbh": "2026-11-17",
   "lumiform": "2026-12-18",
   "luxexperience": "2026-11-11",
+  "lyft": "2026-12-23",
   "maesn": "2026-12-02",
   "magazinogmbh": "2026-11-26",
   "maia": "2026-12-01",
@@ -3911,7 +3922,7 @@
   "roboyo": "2026-11-08",
   "roger": "2026-10-28",
   "routinelabs": "2026-11-03",
-  "rubrik": "2026-11-13",
+  "rubrik": "2026-12-23",
   "rubygmbh": "2026-10-27",
   "salesplaybookag": "2026-11-22",
   "samedigmbh": "2026-12-03",
