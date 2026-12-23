@@ -921,6 +921,12 @@
    "board": "eggai",
    "company": "Eggai"
   },
+  "eichholtz": {
+   "ats": "recruitee",
+   "board": "eichholtz",
+   "region": "https://werkenbij.eichholtz.com",
+   "company": "Eichholtz"
+  },
   "eightadvisorysas": {
    "ats": "recruitee",
    "board": "8advisory",
@@ -1001,6 +1007,11 @@
    "ats": "recruitee",
    "board": "envipco",
    "company": "Envipco"
+  },
+  "epay": {
+   "ats": "workable",
+   "board": "epay",
+   "company": "Epay"
   },
   "epilotgmbh": {
    "ats": "recruitee",
@@ -3723,6 +3734,7 @@
   "industrialapplicationsoftwaregmbh": "2026-11-17",
   "innogames": "2026-12-01",
   "instagrid": "2026-11-26",
+  "ippilot": "2026-12-23",
   "isaraerospace": "2026-11-26",
   "iterationonegmbh": "2026-11-22",
   "itmpower": "2026-12-10",
@@ -3755,6 +3767,7 @@
   "lemvosgmbh": "2026-11-04",
   "life360": "2026-12-16",
   "liganovamashltd": "2026-12-17",
+  "lightlyag": "2026-12-23",
   "limatica": "2026-10-29",
   "livellogmbh": "2026-12-22",
   "livestorm": "2026-12-16",
@@ -3939,7 +3952,7 @@
   "shopfully": "2026-12-02",
   "sidekicknetworkgmbhcokg": "2026-12-06",
   "sidessimplydeliverygmbh": "2026-11-26",
-  "sidestream": "2026-11-20",
+  "sidestream": "2026-12-23",
   "siena": "2026-11-07",
   "simirealitymotionsystemsgmbh": "2026-11-29",
   "simpsonstrongtiegmbh": "2026-11-12",
@@ -4064,7 +4077,7 @@
   "workinprogresstextilhandelsgmbh": "2026-12-10",
   "workistgmbh": "2026-12-13",
   "worldwideplacementlimited": "2026-10-29",
-  "wrthcloudservicesgmbh": "2026-11-23",
+  "wrthcloudservicesgmbh": "2026-12-23",
   "wundermanthompson": "2026-12-20",
   "wundermobility": "2026-10-30",
   "xaltbusinessconsultinggmbh": "2026-11-09",

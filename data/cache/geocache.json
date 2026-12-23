@@ -928,6 +928,12 @@
 "lon": 3.1839,
 "state": "FR-HDF"
 },
+"*|hengelo": {
+"cc": "nl",
+"lat": 52.2523,
+"lon": 6.7955,
+"state": "NL-OV"
+},
 "*|hilversum": {
 "cc": "nl",
 "lat": 52.2316,
@@ -1958,6 +1964,12 @@
 "lon": 138.6769,
 "state": "AU-SA"
 },
+"*|southampton": {
+"cc": "gb",
+"lat": 50.9025,
+"lon": -1.4042,
+"state": "GB-ENG"
+},
 "*|southampton depot": {
 "cc": "gb",
 "lat": 50.9149,
@@ -2275,6 +2287,7 @@
 "lon": -2.5781,
 "state": "GB-ENG"
 },
+"*|werken op afstand": null,
 "*|west midlands": {
 "cc": "gb",
 "lat": 52.5054,
@@ -2292,6 +2305,12 @@
 "lat": 47.3227,
 "lon": 8.7981,
 "state": "CH-ZH"
+},
+"*|weybridge": {
+"cc": "gb",
+"lat": 51.3727,
+"lon": -0.4549,
+"state": "GB-ENG"
 },
 "*|willows factory, bridgwater": null,
 "*|winchester": {
@@ -3596,6 +3615,12 @@
 "lon": 7.6252,
 "state": "DE-NW"
 },
+"de|n.v.t.": {
+"cc": "de",
+"lat": 49.0199,
+"lon": 8.0705,
+"state": "DE-RP"
+},
 "de|nationwide": null,
 "de|neckarsulm": {
 "cc": "de",
@@ -3740,6 +3765,12 @@
 "lat": 48.8909,
 "lon": 8.7026,
 "state": "DE-BW"
+},
+"de|planegg": {
+"cc": "de",
+"lat": 48.1037,
+"lon": 11.422,
+"state": "DE-BY"
 },
 "de|plochingen": {
 "cc": "de",
@@ -4101,6 +4132,7 @@
 "lon": 7.8733,
 "state": "DE-NW"
 },
+"de|werken op afstand": null,
 "de|wernau": {
 "cc": "de",
 "lat": 48.6889,
