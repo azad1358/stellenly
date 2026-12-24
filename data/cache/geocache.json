@@ -1705,6 +1705,12 @@
 "lon": 0.5633,
 "state": "GB-ENG"
 },
+"*|rangsdorf": {
+"cc": "de",
+"lat": 52.2914,
+"lon": 13.4189,
+"state": "DE-BB"
+},
 "*|reading": {
 "cc": "gb",
 "lat": 51.4564,
@@ -3819,6 +3825,12 @@
 "lat": 49.4519,
 "lon": 7.5543,
 "state": "DE-RP"
+},
+"de|rangsdorf": {
+"cc": "de",
+"lat": 52.2914,
+"lon": 13.4189,
+"state": "DE-BB"
 },
 "de|ratingen": {
 "cc": "de",
