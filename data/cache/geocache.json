@@ -1277,6 +1277,12 @@
 "lat": 51.5338,
 "lon": -0.2261
 },
+"*|londres, bond street": {
+"cc": "gb",
+"lat": 51.5135,
+"lon": -0.1471,
+"state": "GB-ENG"
+},
 "*|londres, department store": {
 "cc": "gb",
 "lat": 51.5689,
