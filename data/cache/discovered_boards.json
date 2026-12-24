@@ -1971,6 +1971,11 @@
    "board": "neko-health",
    "company": "Neko Health"
   },
+  "neotaste": {
+   "ats": "ashby",
+   "board": "neotaste",
+   "company": "Neotaste"
+  },
   "netbird": {
    "ats": "ashby",
    "board": "netbird",
