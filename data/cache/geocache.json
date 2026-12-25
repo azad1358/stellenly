@@ -738,6 +738,12 @@
 "lon": 1.151,
 "state": "FR-NOR"
 },
+"*|exeter": {
+"cc": "gb",
+"lat": 50.7256,
+"lon": -3.5269,
+"state": "GB-ENG"
+},
 "*|falkirk": {
 "cc": "gb",
 "lat": 55.9992,
@@ -841,6 +847,12 @@
 "lat": 35.053,
 "lon": -78.9377,
 "state": "US-NC"
+},
+"*|gloucester": {
+"cc": "gb",
+"lat": 51.8654,
+"lon": -2.2458,
+"state": "GB-ENG"
 },
 "*|gloucestershire": {
 "cc": "gb",
@@ -2094,6 +2106,12 @@
 "cc": "fr",
 "lat": 43.6045,
 "lon": 1.4442
+},
+"*|truro": {
+"cc": "gb",
+"lat": 50.2633,
+"lon": -5.0518,
+"state": "GB-ENG"
 },
 "*|tunbridge wells": {
 "cc": "gb",
