@@ -3088,6 +3088,13 @@
 "visa":false,
 "reloc":false
 },
+"061c9b60133533c2b5b3":{
+"h":"0ed03da41185",
+"german":"required",
+"salary":null,
+"visa":false,
+"reloc":false
+},
 "061e2bb37d5f8fc0ed0d":{
 "h":"dda780fd30cb",
 "german":"nice_to_have",
