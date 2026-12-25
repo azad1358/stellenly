@@ -73217,6 +73217,16 @@
 "visa":false,
 "reloc":true
 },
+"aab8470d729bad196c68":{
+"h":"937fa314c9dd",
+"german":"not_mentioned",
+"salary":[
+170200,
+230000
+],
+"visa":false,
+"reloc":false
+},
 "aabcc4c1353ca2341b83":{
 "h":"c1dff45e9431",
 "salary":null,
