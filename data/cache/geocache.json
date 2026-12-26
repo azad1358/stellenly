@@ -2409,6 +2409,12 @@
 "lat": 52.0415,
 "lon": 4.3689
 },
+"*|ypenburg, nl": {
+"cc": "nl",
+"lat": 52.0415,
+"lon": 4.3689,
+"state": "NL-ZH"
+},
 "*|yssingeaux": {
 "cc": "fr",
 "lat": 45.1436,
