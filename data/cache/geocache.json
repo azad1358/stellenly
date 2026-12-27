@@ -5,6 +5,7 @@
 "lon": 5.3031,
 "state": "NL-NB"
 },
+"*|+/-1 central european time": null,
 "*|+/-1 central european time/remote": null,
 "*|9th arrondissement of paris, 75009, paris": {
 "cc": "fr",
@@ -556,6 +557,12 @@
 "cc": "gb",
 "lat": 52.4082,
 "lon": -1.5105,
+"state": "GB-ENG"
+},
+"*|cowes, isle of wight": {
+"cc": "gb",
+"lat": 50.7633,
+"lon": -1.2985,
 "state": "GB-ENG"
 },
 "*|croydon": {
