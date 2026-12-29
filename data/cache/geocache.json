@@ -3508,6 +3508,12 @@
 "lon": 12.3747,
 "state": "DE-SN"
 },
+"de|lengede": {
+"cc": "de",
+"lat": 52.2105,
+"lon": 10.3003,
+"state": "DE-NI"
+},
 "de|leonberg": {
 "cc": "de",
 "lat": 48.8013,
