@@ -500,6 +500,11 @@
    "board": "carbmee",
    "company": "Carbmee"
   },
+  "carbonrobotics": {
+   "ats": "ashby",
+   "board": "carbon-robotics",
+   "company": "Carbon Robotics"
+  },
   "causaprima": {
    "ats": "ashby",
    "board": "causaprima",
@@ -551,6 +556,11 @@
    "board": "cinder",
    "company": "Cinder"
   },
+  "cint": {
+   "ats": "ashby",
+   "board": "Cint",
+   "company": "Cint"
+  },
   "circonomit": {
    "ats": "workable",
    "board": "circonomit",
@@ -580,6 +590,11 @@
    "ats": "ashby",
    "board": "clipboard",
    "company": "Clipboard"
+  },
+  "clipbook": {
+   "ats": "ashby",
+   "board": "Clipbook",
+   "company": "Clipbook"
   },
   "cloover": {
    "ats": "personio",
@@ -3105,6 +3120,11 @@
    "ats": "recruitee",
    "board": "trustedshops",
    "company": "Trusted Shops SE (DE)"
+  },
+  "trustoo": {
+   "ats": "ashby",
+   "board": "trustoo",
+   "company": "Trustoo"
   },
   "tsmg": {
    "ats": "lever",
