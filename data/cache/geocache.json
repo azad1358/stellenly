@@ -2034,6 +2034,12 @@
 "lon": -2.1602,
 "state": "GB-ENG"
 },
+"*|stoke poges": {
+"cc": "gb",
+"lat": 51.5477,
+"lon": -0.5856,
+"state": "GB-ENG"
+},
 "*|stoke-on-trent": {
 "cc": "gb",
 "lat": 53.0162,

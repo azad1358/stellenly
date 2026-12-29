@@ -910,6 +910,11 @@
    "board": "d-ploy",
    "company": "D Ploy"
   },
+  "driftrock": {
+   "ats": "workable",
+   "board": "driftrock",
+   "company": "Driftrock"
+  },
   "dryft": {
    "ats": "ashby",
    "board": "dryft",
@@ -2537,6 +2542,11 @@
    "board": "Resonance",
    "company": "Resonance"
   },
+  "resourcefultalentgroup": {
+   "ats": "recruitee",
+   "board": "resourcefultalentgroup",
+   "company": "Resourceful Talent Group"
+  },
   "revel8": {
    "ats": "personio",
    "board": "revel8",
@@ -3572,6 +3582,7 @@
   "beilmannmarketinggmbh": "2026-12-09",
   "beneeringgmbh": "2026-12-03",
   "berlinmetropolitanschool": "2026-11-17",
+  "berlinxperience": "2026-12-29",
   "betterdocgmbh": "2026-11-27",
   "beyondservicegmbh": "2026-10-27",
   "bgprevent": "2026-11-03",
@@ -3732,7 +3743,7 @@
   "gasfin": "2026-11-20",
   "gasolina": "2026-11-23",
   "gaudergmbh": "2026-12-22",
-  "generalmind": "2026-11-29",
+  "generalmind": "2026-12-29",
   "genuinebeautygmbh": "2026-12-27",
   "getbeautyai": "2026-11-18",
   "gethr": "2026-12-04",
@@ -3972,7 +3983,7 @@
   "qualtrics": "2026-12-06",
   "qunomedical": "2026-12-29",
   "rainforrentinternational": "2026-11-13",
-  "raisin": "2026-11-26",
+  "raisin": "2026-12-29",
   "rapidpioneers": "2026-11-26",
   "reactivemarkets": "2026-11-11",
   "reddit": "2026-12-23",
@@ -4026,7 +4037,7 @@
   "smartly": "2026-12-17",
   "smartlyio": "2026-11-10",
   "smartmicro": "2026-12-26",
-  "soficonv": "2026-11-08",
+  "soficonv": "2026-12-29",
   "softr": "2026-11-22",
   "sojiaiug": "2026-11-22",
   "solactiveag": "2026-12-26",
