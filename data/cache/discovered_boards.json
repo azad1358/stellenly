@@ -2527,6 +2527,11 @@
    "board": "revel8",
    "company": "Revel8"
   },
+  "reversinglabs": {
+   "ats": "workable",
+   "board": "reversinglabs",
+   "company": "Reversinglabs"
+  },
   "rewire": {
    "ats": "recruitee",
    "board": "rewire",
@@ -3701,6 +3706,7 @@
   "freshcellssystemsengineeringgmbh": "2026-11-03",
   "funded": "2026-12-22",
   "futurail": "2026-12-03",
+  "futurecloudtechnologies": "2026-12-29",
   "futuredemand": "2026-12-02",
   "gameduell": "2026-11-17",
   "gasfin": "2026-11-20",
