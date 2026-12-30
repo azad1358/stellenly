@@ -57650,6 +57650,13 @@
 "visa":false,
 "reloc":false
 },
+"84ef6f89c0fbf39e67c9":{
+"h":"007e0b99f449",
+"german":"required",
+"salary":null,
+"visa":false,
+"reloc":false
+},
 "84efe4678b418e707cf7":{
 "h":"f28d72c6e8a4",
 "german":"required",
@@ -67926,6 +67933,13 @@
 "9be91c73091fc97e4ac5":{
 "h":"f48f3951efe3",
 "german":"required",
+"salary":null,
+"visa":false,
+"reloc":false
+},
+"9bea80b871546fc74c24":{
+"h":"aba1d6078c8f",
+"german":"nice_to_have",
 "salary":null,
 "visa":false,
 "reloc":false
