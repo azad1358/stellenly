@@ -1126,6 +1126,12 @@
 "lat": 46.5218,
 "lon": 6.6327
 },
+"*|lauterbourg": {
+"cc": "fr",
+"lat": 48.9751,
+"lon": 8.1767,
+"state": "FR-GES"
+},
 "*|le mans": {
 "cc": "fr",
 "lat": 48.0074,
@@ -3098,6 +3104,12 @@
 "lat": 48.7984,
 "lon": 9.0624,
 "state": "DE-BW"
+},
+"de|germering": {
+"cc": "de",
+"lat": 48.1374,
+"lon": 11.3614,
+"state": "DE-BY"
 },
 "de|gernsheim": {
 "cc": "de",

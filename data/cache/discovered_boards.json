@@ -122,6 +122,11 @@
    "board": "agile-defense",
    "company": "Agile Defense"
   },
+  "aheadgmbh": {
+   "ats": "personio",
+   "board": "ahead-gmbh",
+   "company": "Ahead Gmbh"
+  },
   "aikidosecurity": {
    "ats": "recruitee",
    "board": "aikidosecurity",
@@ -895,6 +900,11 @@
    "board": "doctrine",
    "company": "Doctrine"
   },
+  "docuware": {
+   "ats": "personio",
+   "board": "docuware",
+   "company": "DocuWare"
+  },
   "doit": {
    "ats": "ashby",
    "board": "doit",
@@ -929,6 +939,11 @@
    "ats": "ashby",
    "board": "duna",
    "company": "Duna"
+  },
+  "ecovacseuropegmbh": {
+   "ats": "personio",
+   "board": "ecovacs-europe-gmbh",
+   "company": "Ecovacs Europe Gmbh"
   },
   "edri": {
    "ats": "personio",
@@ -1549,6 +1564,11 @@
    "board": "intrinsicrobotics",
    "company": "intrinsicrobotics"
   },
+  "invensitygroup": {
+   "ats": "personio",
+   "board": "invensity-group",
+   "company": "Invensity Group"
+  },
   "ircagroup": {
    "ats": "lever",
    "board": "ircagroup",
@@ -1705,6 +1725,11 @@
    "ats": "lever",
    "board": "laminarprojects",
    "company": "Laminarprojects"
+  },
+  "lanch": {
+   "ats": "personio",
+   "board": "lanch",
+   "company": "LANCH"
   },
   "langchain": {
    "ats": "ashby",
@@ -1991,6 +2016,11 @@
    "board": "navflex",
    "company": "Navflex"
   },
+  "ncgroup": {
+   "ats": "personio",
+   "board": "nc-group",
+   "company": "Nc Group"
+  },
   "nebuly": {
    "ats": "ashby",
    "board": "nebuly",
@@ -2141,6 +2171,11 @@
    "ats": "ashby",
    "board": "Omnea",
    "company": "Omnea"
+  },
+  "omniit": {
+   "ats": "personio",
+   "board": "omniit",
+   "company": "Omniit"
   },
   "onapsis": {
    "ats": "greenhouse",
@@ -3176,6 +3211,11 @@
    "board": "unu",
    "company": "United Nations University"
   },
+  "unternehmertumggmbh": {
+   "ats": "personio",
+   "board": "unternehmertum",
+   "company": "UnternehmerTUM gGmbH"
+  },
   "up42gmbh": {
    "ats": "recruitee",
    "board": "up42gmbh",
@@ -3245,6 +3285,11 @@
    "ats": "greenhouse",
    "board": "via",
    "company": "via"
+  },
+  "vier": {
+   "ats": "personio",
+   "board": "vier",
+   "company": "Vier"
   },
   "viessmann": {
    "ats": "ashby",
@@ -3632,6 +3677,7 @@
   "chaptersgroupag": "2026-11-26",
   "cherryventures": "2026-11-30",
   "choco": "2026-11-10",
+  "chrono24": "2026-12-31",
   "cision": "2026-11-01",
   "cityscience": "2026-10-27",
   "clariness": "2026-12-12",
@@ -3850,6 +3896,7 @@
   "liganovamashltd": "2026-12-17",
   "lightlyag": "2026-12-23",
   "limatica": "2026-10-29",
+  "liveeogmbh": "2026-12-31",
   "livellogmbh": "2026-12-22",
   "livestorm": "2026-12-16",
   "lleverage": "2026-10-30",
@@ -4149,6 +4196,7 @@
   "welovexgmbh": "2026-12-06",
   "wepush": "2026-11-29",
   "werraenergiegmbh": "2026-10-28",
+  "westwinggroupse": "2026-12-31",
   "wettercomgmbh": "2026-10-27",
   "wettercomgroupgmbh": "2026-11-27",
   "whowgamesgmbh": "2026-11-23",
