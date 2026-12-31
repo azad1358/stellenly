@@ -947,6 +947,12 @@
 "lon": 3.1839,
 "state": "FR-HDF"
 },
+"*|hemel hempstead": {
+"cc": "gb",
+"lat": 51.7512,
+"lon": -0.4725,
+"state": "GB-ENG"
+},
 "*|hengelo": {
 "cc": "nl",
 "lat": 52.2523,
