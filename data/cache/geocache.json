@@ -799,6 +799,12 @@
 "lon": 8.7599,
 "state": "CH-SZ"
 },
+"*|füllinsdorf": {
+"cc": "ch",
+"lat": 47.5057,
+"lon": 7.73,
+"state": "CH-BL"
+},
 "*|gatwick airport": {
 "cc": "gb",
 "lat": 51.1541,
