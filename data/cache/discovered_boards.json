@@ -940,6 +940,11 @@
    "board": "duna",
    "company": "Duna"
   },
+  "ecosia": {
+   "ats": "ashby",
+   "board": "ecosia.org",
+   "company": "Ecosia"
+  },
   "ecovacseuropegmbh": {
    "ats": "personio",
    "board": "ecovacs-europe-gmbh",
@@ -3780,7 +3785,7 @@
   "firesprite": "2026-12-13",
   "firstmomentumventures": "2026-12-04",
   "fiskaly": "2026-11-26",
-  "fivetran": "2026-11-26",
+  "fivetran": "2027-01-02",
   "fixfirst": "2026-11-17",
   "flaconi": "2026-11-08",
   "flipper": "2026-11-03",
